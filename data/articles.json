@@ -16,67 +16,118 @@
     ],
     "articles": [
       {
-        "pmid": "43037661",
-        "title": "Impact of donor size on short- and long-term outcomes in pediatric kidney transplant recipients: where is the mismatch limit? Analysis of the Scientific Registry of Transplant Recipients database.",
-        "abstract": "BACKGROUND AND HYPOTHESIS: The impact of kidney size mismatch on outcomes after pediatric kidney transplantation remains poorly understood. This study aimed to evaluate the impact of donor-recipient height mismatch on short- and long-term outcomes in pediatric kidney transplant recipients. METHODS: We conducted a retrospective cohort study using the Scientific Registry of Transplant Recipients (SRTR), including pediatric kidney transplant recipients between 2010 and 2020. The primary endpoint was graft loss; secondary endpoints were overall survival, acute rejection, and kidney function. Hazard ratios were calculated using Fine and Gray's proportional subdistribution hazards models. RESULTS: A total of 5321 patients were included (mean age 10.4 ± 5.2 years). A higher donor to recipient height ratio was associated with an increased risk of graft loss (HR 1.90; 95% CI 1.09-3.30; p = 0.023). However, this adverse effect decreased with increasing recipient age (interaction age × HD/Rr: HR 0.93; 95% CI 0.88-0.99; p = 0.016). No significant differences were observed regarding acute rejection or overall survival. CONCLUSION: Donor-recipient height mismatch increases the risk of graft loss in children; but this adverse effect diminished with recipient age. While height matching should be prioritized in early childhood, flexible allocation, including the use of larger adult living donor organs, remains a sound clinical strategy in children with chronic kidney disease stage 5, as the benefits of transplantation outweigh the risk of size mismatch.",
+        "pmid": "42678921",
+        "title": "Thrombin-antithrombin complex and fibrinogen predict microangiopathic acute kidney injury in patients with traumatic injuries.",
+        "abstract": "Acute kidney injury (AKI) develops in 20% to 40% of patients with injuries and contributes to poor outcomes. In sepsis and critical illness, dysregulated coagulation and fibrinolysis are linked to microangiopathic kidney dysfunction, but similar relationships in trauma remain poorly characterized. We performed a secondary analysis of a single-center randomized controlled trial of adult patients with severe traumatic injuries. Plasma thrombin-antithrombin (TAT), plasmin-α2-antiplasmin (PAP), and fibrinogen levels were measured within 2 hours of injury and 6 hours later. AKI was defined by the Risk, Injury, Failure, Loss, and End-stage kidney disease criteria. Adjusted logistic regression models evaluated biomarker associations with AKI and receiver operating characteristic analyses identified discriminatory thresholds. Among 149 patients, 30 (20.1%) developed AKI. Patients with AKI had higher TAT and PAP concentrations and lower fibrinogen levels at both time points. The 6-hour TAT-to-fibrinogen ratio was independently associated with AKI (adjusted odds ratio, 7.17; 95% confidence interval, 2.34-21.9; P = .001; area under the curve = 0.88). Supplemental analyses demonstrated consistent associations for TAT and fibrinogen levels individually, whereas PAP level was not independently predictive. A 6-hour TAT level of <99 pg/mL identified patients unlikely to develop AKI (negative predictive value [NPV], 93.9%). Fibrinogen levels of >173 mg/dL showed a low likelihood of AKI (NPV, 88.2%). Elevated TAT and reduced fibrinogen levels measured 6 hours after injury were independently associated with AKI. This suggests that early coagulation imbalance may reflect evolving microvascular kidney dysfunction in patients with injuries and warrants the evaluation of the TAT-to-fibrinogen ratio as an early marker of trauma-related AKI. This trial was registered at www.clinicaltrials.gov as NCT02535949.",
         "authors": [
-          "Serna-Higuita Lina Maria",
-          "Quintero-Gómez Laura Cristina",
-          "Herrera-Almanza Laura",
-          "Velázquez Penagos Jesús Arnulfo",
-          "Villegas-Arbeláez Esteban",
-          "Isaza-López María Carolina",
-          "Hernández-Herrera Gilma",
-          "Serna-Campuzano Angelica",
-          "Rojas-Rosas Luisa Fernanda",
-          "Ochoa-García Carolina Lucia",
-          "van Beekum Cornelio J",
-          "Königsrainer Alfred",
-          "Peter Martus",
-          "Quante Markus"
+          "Zakar Rida",
+          "Topper Gena V",
+          "Abdullah Abiha",
+          "Mollen Morgan",
+          "Subhasish Tvisha",
+          "Younes Reem",
+          "Zenati Mazen S",
+          "Thomas Kimberly A",
+          "Egodage Tanya",
+          "Kerlin Bryce A",
+          "Bochicchio Grant V",
+          "Mihalko Emily P",
+          "Coleman Julia R",
+          "Spinella Philip C",
+          "Shea Susan M",
+          "Neal Matthew D"
         ],
-        "journal": "Pediatric nephrology (Berlin, Germany)",
-        "pub_date": "2026 Nov 16",
+        "journal": "Blood advances",
+        "pub_date": "2026 Nov 24",
+        "pub_types": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "keywords": [],
+        "mesh_terms": [
+          "Humans",
+          "Acute Kidney Injury",
+          "Female",
+          "Male",
+          "Fibrinogen",
+          "Adult",
+          "Biomarkers",
+          "Wounds and Injuries",
+          "Peptide Hydrolases",
+          "Antithrombin III",
+          "Middle Aged",
+          "alpha-2-Antiplasmin"
+        ],
+        "doi": "10.1182/bloodadvances.2026020806",
+        "is_high_impact": false,
+        "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42678921/",
+        "fetched_at": "2026-11-30T20:54:40.720225"
+      },
+      {
+        "pmid": "43079703",
+        "title": "Second-to-Third-Trimester Progression of Fetal Urinary Tract Dilation and Childhood Chronic Kidney Disease.",
+        "abstract": "OBJECTIVE: To identify sonographic predictors of chronic kidney disease (CKD) at ages 1, 3 and 5 years in children with mild second-trimester urinary tract dilation (UTD) that progressed to severe third-trimester dilation. METHOD: Retrospective cohort study at a tertiary fetal CAKUT (congenital anomaly of the kidney and urinary tract) clinic; prenatal data from January 2015 to September 2020, with follow-up through May 2026. Ninety-four fetuses were analyzed. CKD was defined as an estimated glomerular filtration rate < 90 mL/min/1.73 m2 confirmed ≥ 3 months apart from age 1 year. K1 denoted the more affected kidney (wider anterior-posterior renal pelvic diameter), and K2 the contralateral kidney. Predictors were identified using Firth-penalized logistic regression with leave-one-out cross-validation. RESULTS: CKD developed in 15 of 94 children (16%) followed for a median of 8.7 years (IQR 7.4-10.2); all were male with bilateral involvement. Within the bilateral subgroup (n = 38), parenchymal abnormality of the less-affected kidney (K2) and bladder abnormality were the two independent predictors of CKD on Firth multivariable regression (K2 parenchymal OR 7.48, 95% CI 1.13-49.35; bladder OR 9.60, 95% CI 1.49-61.68), achieving an apparent AUC of 0.872 and a leave-one-out cross-validated AUC of 0.806. CONCLUSION: Fetuses with mild second-trimester UTD that progress to severe third-trimester UTD carry a clinically significant risk of early-childhood CKD. Third-trimester findings of the less-affected kidney may support prenatal risk stratification, pending external validation in an independent cohort.",
+        "authors": [
+          "Borovitz Yael",
+          "Geron Yossi",
+          "Meir David Ben",
+          "Levi Tamara",
+          "Davidovits Miriam",
+          "Landau Daniel",
+          "Bardin Ron",
+          "Gilboa Yinon",
+          "Perlman Sharon"
+        ],
+        "journal": "Prenatal diagnosis",
+        "pub_date": "2026 Nov 24",
         "pub_types": [
           "Journal Article"
         ],
         "keywords": [
-          "Donor-recipient mismatch",
-          "Graft survival",
-          "Patient survival",
-          "Pediatric kidney transplantation"
+          "chronic kidney disease",
+          "prenatal ultrasound",
+          "renal dysplasia",
+          "third‐trimester scan",
+          "urinary tract dilation"
         ],
         "mesh_terms": [],
-        "doi": "10.1007/s00467-026-07601-2",
+        "doi": "10.1002/pd.70325",
         "is_high_impact": false,
-        "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43037661/",
-        "fetched_at": "2026-11-23T19:55:31.189516"
+        "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43079703/",
+        "fetched_at": "2026-11-30T20:54:40.720298"
       },
       {
-        "pmid": "43045762",
-        "title": "Risk factors for congenital anomalies of the kidney and urinary tract.",
-        "abstract": "BACKGROUND: Congenital anomalies of the kidney and urinary tract (CAKUT) are a leading cause of pediatric renal failure. This study evaluated risk factors and assessed their robustness. METHODS: PubMed, EMBASE, and Scopus searches yielded 33 studies (24 case-control, 9 cohort). Frequentist and Bayesian random-effects meta-analyses estimated associations between CAKUT and maternal/neonatal risks. RESULTS: Frequentist analysis identified increased risk for pre-pregnancy BMI 25.0-29.9 (OR, 1.24; 95% CI, 1.06-1.45), ≥30 (OR, 1.27; 95% CI, 1.07-1.51), and ≥25 kg/m² (OR, 1.24; 95% CI, 1.11-1.37). Maternal age <20 years was protective (OR, 0.61; 95% CI, 0.51-0.73). Other predictors included family history of CAKUT/kidney disease, maternal diabetes subtypes (type 1, type 2, pre-gestational, and gestational diabetes), preterm birth (OR, 1.59; 95% CI, 1.25-2.03), small-for-gestational-age (SGA), and large-for-gestational-age (LGA). Bayesian analysis validated most factors. Although 95% CrIs crossed unity for BMI 25.0-29.9 kg/m², BMI ≥ 30 kg/m², T2DM, SGA, LGA, alcohol consumption, RASi use, and hypertension, their posterior distributions were predominantly above 1. High BMI, family history, and diabetes remained robust in high-quality subsets. CONCLUSIONS: Confirming established risks and identifying novel associations, these findings identify maternal metabolic factors as consistent correlates of CAKUT and support their evaluation as potentially modifiable targets. IMPACT: Current meta-analyses lack synthesis on novel CAKUT determinants (maternal exposures, comorbidities, gestational weight gain, extreme fetal weight) and Bayesian approaches, which are essential to robustly address heterogeneity in sparse data. Our frequentist analysis confirmed established risks and identified novel associations: family history, SGA, LGA, and type 1 and 2 diabetes. Bayesian meta-analysis supported the main findings and showed posterior probabilities that OR > 1 of ≥90% for BMI subgroups, T2DM, RASi use, and hypertension. Maternal metabolic factors are consistently associated with CAKUT and represent potentially modifiable targets that warrant evaluation in future prospective and interventional studies.",
+        "pmid": "43071370",
+        "title": "Long-Term Nonmalignant Chronic Health Conditions in Childhood, Adolescent, and Young Adult Differentiated Thyroid Carcinoma Survivors and the Impact of Radioactive Iodine Therapy: Evidence from Real-World Data.",
+        "abstract": "BACKGROUND: Differentiated thyroid carcinoma (DTC) is the most common endocrine malignancy in children, adolescents, and young adults (CAYA) with survival exceeding 98%. Real-world data on long-term nonmalignant chronic health conditions (CHCs) remain scarce. OBJECTIVE: To characterize long-term nonmalignant CHCs in CAYA DTC survivors relative to cancer-free controls and explore associations with radioactive iodine (RAI) exposure. METHODS: This retrospective cohort study used Clalit Health Services electronic health records (Israel, 1982-2022) comparing 5267 DTC survivors (diagnosed at age < 40) with 21,062 matched cancer-free controls. Incident CHCs occurring ≥2 years post-DTC diagnosis/index-date were assessed across metabolic, cardiovascular, renal, hepatic, gastrointestinal, pulmonary, skeletal, autoimmune/rheumatologic, and emotional domains and were evaluated using Cox proportional hazards models to estimate hazard ratios (HRs) and 95% confidence intervals (CIs). RAI subgroup analyses were exploratory. RESULTS: During a median follow-up of 14.7 years (interquartile range 8.8-23.2), the risk of developing ≥1 CHC did not differ significantly between DTC survivors and cancer-free controls (54.4% vs. 52.0%; HR, 1.05; 95% CI, 1.00-1.11; p = 0.066). Survivors were more likely to experience multimorbidity (≥2 CHCs 35.7% vs. 32.0%) and had higher risks of several specific organ-system conditions: osteoporosis (HR 1.33; 95% CI: 1.14-1.56), chronic kidney disease (HR 1.61; 95% CI: 1.32-1.96), gastroesophageal disorders (HR 1.35; 95% CI: 1.26-1.45), dyslipidemia (HR 1.23; 95% CI: 1.16-1.32), and hypertension (HR 1.21; 95% CI: 1.13-1.29). Pulmonary, cardiovascular, autoimmune, hepatic, and clinically diagnosed emotional disorders did not differ significantly between groups. Exploratory analyses revealed a dose-dependent RAI risk gradient (1 course: HR 1.20; 95% CI: 1.06-1.35; ≥2 courses: HR 1.33; 95% CI: 1.16-1.52). CONCLUSIONS: Despite excellent overall survival, CAYA DTC survivors face a modest overall increase in CHC risk alongside notably greater multisystem morbidity. RAI-associated risk trends are exploratory and need further research. These findings support risk-adapted therapy and structured long-term survivorship monitoring.",
         "authors": [
-          "Chen Chih-Chia",
-          "Lai Pei-Chun",
-          "Shieh Chi-Chang"
+          "Yackobovitch-Gavan Michal",
+          "Bello Rachel",
+          "Oron Tal",
+          "Lazar Liora",
+          "Hayek Samah"
         ],
-        "journal": "Pediatric research",
-        "pub_date": "2026 Nov 17",
+        "journal": "Thyroid : official journal of the American Thyroid Association",
+        "pub_date": "2026 Nov 23",
         "pub_types": [
-          "Journal Article",
-          "Systematic Review"
+          "Journal Article"
         ],
-        "keywords": [],
+        "keywords": [
+          "CAYA survivors",
+          "DTC survivors",
+          "chronic health conditions",
+          "real-world data",
+          "thyroid cancer"
+        ],
         "mesh_terms": [],
-        "doi": "10.1038/s41390-026-05632-x",
+        "doi": "10.1177/10507256261505406",
         "is_high_impact": false,
-        "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43045762/",
-        "fetched_at": "2026-11-23T19:55:31.189579"
+        "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43071370/",
+        "fetched_at": "2026-11-30T20:54:40.720348"
       }
     ],
-    "count": 2,
-    "search_date": "2026-11-23T19:55:31.189635",
+    "count": 3,
+    "search_date": "2026-11-30T20:54:40.720408",
     "days_back": 7
   },
   "adult_nephrology": {
@@ -97,52 +148,102 @@
     ],
     "articles": [
       {
-        "pmid": "42359577",
-        "title": "Low serum testosterone concentrations predict incident frailty in men with HIV.",
-        "abstract": "CONTEXT: Older men with HIV (MWH) experience a higher burden of frailty than age-matched men without HIV, but the biological mechanisms underlying this vulnerability are not completely understood. Testosterone (T) deficiency may contribute to frailty through effects on muscle mass and physical function. OBJECTIVE: To evaluate the associations of free T, total T, and sex hormone-binding globulin (SHBG) with incident frailty among MWH. METHODS: Three hundred six nonfrail MWH (129 robust and 177 prefrail) with longitudinal frailty assessments from the Multicenter AIDS Cohort Study and Women's Interagency HIV Study Combined Cohort Study were enrolled. Incident frailty defined using the Fried frailty phenotype. Free T, total T, and SHBG were measured, with free T assessed by equilibrium dialysis. Marginal structural models were used to estimate associations with frailty outcomes while accounting for time and related covariates. RESULTS: Over a mean follow-up of 9.0 years, low free T (<54 pg/mL) and low total T (<300 ng/dL) were associated with higher risk of incident frailty compared with higher concentrations (hazard ratio [HR]: 2.49, 95% CI: 1.21-5.11; HR: 3.31, 95% CI: 1.26-8.68, respectively). Sex hormone-binding globulin concentrations were not consistently associated with frailty outcomes. CONCLUSION: Low T levels predict incident frailty in MWH. Assessment of androgen status may help identify men at increased frailty risk. Further investigations are warranted to assess the role of T therapy in frailty prevention.",
+        "pmid": "42678921",
+        "title": "Thrombin-antithrombin complex and fibrinogen predict microangiopathic acute kidney injury in patients with traumatic injuries.",
+        "abstract": "Acute kidney injury (AKI) develops in 20% to 40% of patients with injuries and contributes to poor outcomes. In sepsis and critical illness, dysregulated coagulation and fibrinolysis are linked to microangiopathic kidney dysfunction, but similar relationships in trauma remain poorly characterized. We performed a secondary analysis of a single-center randomized controlled trial of adult patients with severe traumatic injuries. Plasma thrombin-antithrombin (TAT), plasmin-α2-antiplasmin (PAP), and fibrinogen levels were measured within 2 hours of injury and 6 hours later. AKI was defined by the Risk, Injury, Failure, Loss, and End-stage kidney disease criteria. Adjusted logistic regression models evaluated biomarker associations with AKI and receiver operating characteristic analyses identified discriminatory thresholds. Among 149 patients, 30 (20.1%) developed AKI. Patients with AKI had higher TAT and PAP concentrations and lower fibrinogen levels at both time points. The 6-hour TAT-to-fibrinogen ratio was independently associated with AKI (adjusted odds ratio, 7.17; 95% confidence interval, 2.34-21.9; P = .001; area under the curve = 0.88). Supplemental analyses demonstrated consistent associations for TAT and fibrinogen levels individually, whereas PAP level was not independently predictive. A 6-hour TAT level of <99 pg/mL identified patients unlikely to develop AKI (negative predictive value [NPV], 93.9%). Fibrinogen levels of >173 mg/dL showed a low likelihood of AKI (NPV, 88.2%). Elevated TAT and reduced fibrinogen levels measured 6 hours after injury were independently associated with AKI. This suggests that early coagulation imbalance may reflect evolving microvascular kidney dysfunction in patients with injuries and warrants the evaluation of the TAT-to-fibrinogen ratio as an early marker of trauma-related AKI. This trial was registered at www.clinicaltrials.gov as NCT02535949.",
         "authors": [
-          "Pena Dias Jenny",
-          "Fitzgerald Kathryn C",
-          "Seaberg Eric",
-          "Wolinsky Steven",
-          "Lake Jordan E",
-          "Koletar Susan L",
-          "Shardell Michelle D",
-          "Basaria Shehzad",
-          "Brown Todd T"
+          "Zakar Rida",
+          "Topper Gena V",
+          "Abdullah Abiha",
+          "Mollen Morgan",
+          "Subhasish Tvisha",
+          "Younes Reem",
+          "Zenati Mazen S",
+          "Thomas Kimberly A",
+          "Egodage Tanya",
+          "Kerlin Bryce A",
+          "Bochicchio Grant V",
+          "Mihalko Emily P",
+          "Coleman Julia R",
+          "Spinella Philip C",
+          "Shea Susan M",
+          "Neal Matthew D"
         ],
-        "journal": "The Journal of clinical endocrinology and metabolism",
-        "pub_date": "2026 Nov 18",
+        "journal": "Blood advances",
+        "pub_date": "2026 Nov 24",
         "pub_types": [
           "Journal Article",
-          "Multicenter Study",
-          "Observational Study"
+          "Randomized Controlled Trial"
+        ],
+        "keywords": [],
+        "mesh_terms": [
+          "Humans",
+          "Acute Kidney Injury",
+          "Female",
+          "Male",
+          "Fibrinogen",
+          "Adult",
+          "Biomarkers",
+          "Wounds and Injuries",
+          "Peptide Hydrolases",
+          "Antithrombin III",
+          "Middle Aged",
+          "alpha-2-Antiplasmin"
+        ],
+        "doi": "10.1182/bloodadvances.2026020806",
+        "is_high_impact": false,
+        "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42678921/",
+        "fetched_at": "2026-11-30T20:54:41.837585"
+      },
+      {
+        "pmid": "42096518",
+        "title": "Preemptive assessment of self-care ability increases choice for peritoneal dialysis in patients with kidney failure.",
+        "abstract": "BACKGROUND: Peritoneal dialysis (PD) relies on the patients' efforts to conduct the procedure at home. Uncertainty about their ability to perform PD tasks may deter patients from choosing this modality. We conducted a randomized controlled trial to investigate the impact of preemptive evaluation of self-care PD ability on changing PD uptake. METHODS: Patients with kidney failure approaching dialysis with no definite contraindications for PD were recruited and randomized to control or intervention group. Both groups received kidney replacement therapy (KRT)-targeted education using a shared decision-making approach. Patients in the intervention group underwent additional self-care PD competency assessment, which was conducted by the same team of nephrologists and PD nurses, along with a close family member. Patients were followed until their final dialysis modality was decided or 6 months after enrollment. The primary study outcome was change in PD choice. RESULTS: A total of 263 patients were recruited and followed for 45 [interquartile range (IQR: 33-51)] days. A significant higher rate of PD selection was demonstrated in the intervention group compared with the control group [54.6% (95% CI: 45.7%-63.4%) vs. 38.3% (95% CI: 30.1%-47.2%), P = .008; risk difference = 16.3%, 95% CI: 4.4%-28.2%, P = .007] in the intention-to-treat analysis. Multivariable logistic analysis revealed that preemptive self-care PD competency assessment [Odds ratio (OR) = 2.04, 95% CI: 1.19-3.50, P = .010], prior knowledge of KRT (OR = 2.09, 95% CI: 1.12-3.89, P = .021) and higher education level (OR = 3.11, 95% CI: 1.18-8.16, P = .021, ref: illiterate/primary school) were independent determinants associated with an increased likelihood of PD choice. There was no significant difference in the assessment results of self-care PD ability between patients who chose PD and those who selected hemodialysis. CONCLUSIONS: Preemptive assessment of self-care PD ability, which provides advance information on the feasibility of independent PD or the need for assisted PD, significantly increases PD selection among patients with kidney failure.",
+        "authors": [
+          "Lu Jifang",
+          "Zhou Yin",
+          "Pang Shiqing",
+          "Lai Ruohan",
+          "Su Xinyu",
+          "Fang Wei",
+          "Gu Leyi",
+          "Ni Zhaohui",
+          "Huang Jiaying",
+          "Yuan Jiangzi",
+          "Ying Liang",
+          "Jiang Na"
+        ],
+        "journal": "Nephrology, dialysis, transplantation : official publication of the European Dialysis and Transplant Association - European Renal Association",
+        "pub_date": "2026 Nov 25",
+        "pub_types": [
+          "Journal Article",
+          "Randomized Controlled Trial"
         ],
         "keywords": [
-          "HIV",
-          "SHBG",
-          "frailty",
-          "testosterone"
+          "assisted PD",
+          "kidney replacement therapy",
+          "peritoneal dialysis",
+          "self-care PD ability",
+          "shared-decision making"
         ],
         "mesh_terms": [
-          "Aged",
           "Humans",
+          "Peritoneal Dialysis",
+          "Female",
           "Male",
+          "Self Care",
           "Middle Aged",
-          "Cohort Studies",
           "Follow-Up Studies",
-          "Frailty",
-          "HIV Infections",
-          "Incidence",
-          "Longitudinal Studies",
           "Prognosis",
-          "Sex Hormone-Binding Globulin",
-          "Testosterone"
+          "Aged",
+          "Kidney Failure, Chronic",
+          "Patient Education as Topic",
+          "Choice Behavior"
         ],
-        "doi": "10.1210/clinem/dgag252",
-        "is_high_impact": false,
-        "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42359577/",
-        "fetched_at": "2026-11-23T19:55:32.065996"
+        "doi": "10.1093/ndt/gfag105",
+        "is_high_impact": true,
+        "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42096518/",
+        "fetched_at": "2026-11-30T20:54:41.837673"
       },
       {
         "pmid": "40259794",
@@ -193,469 +294,620 @@
         "doi": "10.1093/eurheartj/ehaf258",
         "is_high_impact": false,
         "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/40259794/",
-        "fetched_at": "2026-11-23T19:55:32.066091"
+        "fetched_at": "2026-11-30T20:54:41.837747"
       },
       {
-        "pmid": "43018048",
-        "title": "Renal Insufficiency and Clinical Outcomes in Acute Ischemic Stroke With Large Infarct: A Prospective Cohort Analysis.",
-        "abstract": "BACKGROUND: This study aimed to investigate whether renal insufficiency (RI) modifies the effectiveness and safety of endovascular treatment (EVT) in patients with acute ischemic stroke and large infarct in a real-world setting. METHODS: This study was a post hoc analysis of a prospective multicenter cohort study. RI was defined as an estimated glomerular filtration rate <90 mL/min per 1.73 m2 on admission. Patients were treated with EVT plus standard medical treatment or standard medical treatment alone and were stratified by RI status. The primary effectiveness outcome was favorable outcome (modified Rankin scale 0-3) at 90 days. Safety outcomes included symptomatic intracranial hemorrhage and 90-day mortality. RESULTS: Among 745 patients with acute ischemic stroke and large infarct, 343 (46.0%) had RI and 490 (65.8%) underwent EVT. Compared with standard medical treatment, EVT was associated with improved functional outcomes (modified Rankin scale 0-3) in both the RI (adjusted odds ratio [OR] 2.55 [95% CI, 1.15-5.68], P=0.022) and the non-RI group (adjusted OR 2.65 [95% CI, 1.49-4.73], P=0.001). EVT was also associated with higher risks of symptomatic intracranial hemorrhage in both groups (P=0.002 and 0.007, respectively), whereas no significant difference in mortality was observed. Results were consistent in the inverse probability-weighted analyses. No statistically significant interaction was observed between RI status and treatment effect for effectiveness or safety outcomes. CONCLUSIONS: In patients with acute ischemic stroke and large infarct, EVT was associated with improved functional outcomes but a higher risk of hemorrhagic complications. We did not find statistically significant evidence of interaction between EVT and RI status for 90-day outcomes.",
+        "pmid": "43084008",
+        "title": "Long-term renal outcomes and systemic complications in chronic hypoparathyroidism under conventional therapy: a multicenter cohort study.",
+        "abstract": "PURPOSE: To evaluate long-term clinical outcomes and systemic complications in patients with chronic hypoparathyroidism (HP) managed with conventional therapy at tertiary endocrinology centers. METHODS: This retrospective multicenter cohort study included patients followed at four referral centers in Rio de Janeiro, Brazil (2018-2021). Demographic, clinical, laboratory, therapeutic, and complication data were evaluated. Data are presented as n (%) or median (p25-p75). RESULTS: Of 113 participants (93.8% women; median age 46 years [37-56]; median disease duration 7.5 years [4-15]), HP was postsurgical in 93.8%, most often for nontoxic multinodular goiter (63.8%). Conventional therapy improved serum calcium and reduced phosphate (both p < 0.001). Estimated glomerular filtration rate (eGFR) declined over follow-up (93.1 vs. 81.1 mL/min/1.73 m²; p < 0.001), with chronic kidney disease (CKD) progression in 32.3%. Advanced CKD stages were associated with systemic arterial hypertension (SAH) and diabetes mellitus (DM) (p < 0.001 and p = 0.001). Participants with CKD progression were older (62 vs. 57 years; p = 0.036) and had longer disease duration (12 vs. 7 years; p = 0.025) than non-progressors; osteopenia was also more prevalent among them (24.1% vs. 5.0%; p = 0.018). CONCLUSION: Although conventional therapy promotes adequate metabolic control, clinically relevant complications persist, most notably progressive renal decline affecting nearly one-third of the cohort. CKD progression was associated with older age, longer disease duration, and a higher burden of SAH and DM, indicating a multifactorial process rather than a single cause. These findings underscore the need for rigorous long-term monitoring of renal and cardiometabolic risk in chronic HP, and for prospective, adjusted studies to clarify the specific contribution of the disease and its treatment.",
         "authors": [
-          "Ma Jinfu",
-          "Wang Lilan",
-          "Peng Zhouzhou",
-          "Zhao Min",
-          "Guo Changwei",
-          "Song Jiaxing",
-          "Xu Xu",
-          "Wang Zhixi",
-          "Chen Mingyang",
-          "Yang Yihui",
-          "Fan Yuhan",
-          "Wang Shuangzhi",
-          "Zhu Haoxuan",
-          "Li Gaoming",
-          "Shi Xiaolei",
-          "Zi Wenjie"
+          "Martins Henri Patrick",
+          "Alencar Jairo Maropo de",
+          "Soares Ludmila Hipólito Mesquita",
+          "Braucks Gisele Rieffel",
+          "Cantoni Joyce",
+          "Alves Coelho do Amaral Maria Caroline",
+          "Velarde Luis Guillermo Coca",
+          "da Cruz Filho Rubens Antunes",
+          "Soares Débora Vieira"
         ],
-        "journal": "Journal of the American Heart Association",
-        "pub_date": "2026 Nov 17",
+        "journal": "Endocrine",
+        "pub_date": "2026 Nov 25",
         "pub_types": [
           "Journal Article",
           "Multicenter Study"
         ],
         "keywords": [
-          "acute ischemic stroke",
-          "clinical outcomes",
-          "endovascular treatment",
-          "large infarct",
-          "renal insufficiency"
+          "Calcium metabolism",
+          "Chronic kidney disease",
+          "Conventional therapy",
+          "Hypoparathyroidism",
+          "Long-term outcomes"
         ],
         "mesh_terms": [
           "Humans",
-          "Male",
+          "Hypoparathyroidism",
           "Female",
-          "Ischemic Stroke",
-          "Prospective Studies",
-          "Endovascular Procedures",
-          "Aged",
-          "Treatment Outcome",
-          "Renal Insufficiency",
-          "Risk Factors",
-          "Glomerular Filtration Rate",
-          "Aged, 80 and over",
           "Middle Aged",
-          "Time Factors",
-          "Intracranial Hemorrhages"
+          "Retrospective Studies",
+          "Renal Insufficiency, Chronic",
+          "Male",
+          "Adult",
+          "Glomerular Filtration Rate",
+          "Treatment Outcome",
+          "Disease Progression",
+          "Cohort Studies"
         ],
-        "doi": "10.1161/JAHA.126.050498",
+        "doi": "10.1007/s12020-026-04765-7",
         "is_high_impact": false,
-        "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43018048/",
-        "fetched_at": "2026-11-23T19:55:32.066179"
+        "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43084008/",
+        "fetched_at": "2026-11-30T20:54:41.837813"
       },
       {
-        "pmid": "43068965",
-        "title": "Associations between urate‑lowering strategies and kidney function trajectories: a real‑world comparative study.",
-        "abstract": "Hyperuricemia contributes to chronic kidney disease progression, yet whether different urate-lowering agents are associated with distinct kidney function trajectories remains unclear. This retrospective cohort study evaluated the associations between dotinurad, a selective urate transporter 1 (URAT1) inhibitor, and kidney function trajectories compared with benzbromarone and allopurinol. Adults treated with uric acid lowering agents (ULAs) at a university hospital between January 2021 and April 2024 were included. The primary outcome was annual change in estimated glomerular filtration rate (eGFR). Secondary outcomes included rapid eGFR decline (≥4 mL/min/1.73 m2/year) and sustained eGFR decline (≥10% from baseline). Among 605 patients (median follow-up 369 days), adjusted mixed-effects analyses estimated annual eGFR slopes of -1.58, -1.87, and -0.78 mL/min/1.73 m2/year for allopurinol, benzbromarone, and dotinurad, respectively, with no significant between-group differences. Rapid eGFR decline occurred in 16.8%, 26.2%, and 12.2% of patients receiving allopurinol, benzbromarone, and dotinurad, respectively. In multivariable logistic regression, compared with benzbromarone, both dotinurad (odds ratio [OR]: 0.34, 95% confidence interval [CI]: 0.16-0.75) and allopurinol (OR: 0.55, 95% CI: 0.31-0.99) were associated with lower odds of rapid eGFR decline. Sensitivity analyses using alternative decline thresholds (≥3 or ≥5 mL/min/1.73 m2/year) yielded similar findings. In Cox analyses, compared with benzbromarone, dotinurad was associated with a lower hazard of sustained eGFR decline (hazard ratio [HR]: 0.46, 95% CI: 0.24-0.88). These findings suggest potential differences in kidney outcomes across urate-lowering strategies.",
+        "pmid": "42966155",
+        "title": "Adjunctive fucoidan, fucoxanthin, and l-carnitine mitigate albuminuria and preserve eGFR over a 12-week treatment period in diabetic kidney disease: A translational study and proof-of-concept randomized clinical trial.",
+        "abstract": "BACKGROUND AND AIM: Standard therapies for diabetic kidney disease (DKD) reduce albuminuria but trigger an acute eGFR decline, limiting clinical initiation. We evaluated whether a standardized marine formula comprising oligo-fucoidan, fucoxanthin, and l-carnitine (FFL) provides potential renoprotective effects with stable renal function. METHODS: Preclinically, diabetic CKD mice received FFL for 8 weeks. Clinically, a 12-week randomized trial evaluated adjunctive FFL in DKD patients receiving SGLT2 inhibitors (100%) and ACEIs/ARBs (85.5%). Efficacy was analyzed using baseline-adjusted robust ANCOVA (per-protocol, n = 55) and validated under intention-to-treat (ITT, n = 63) sensitivity analysis with Baseline Observation Carried Forward imputation. RESULTS: Preclinically, FFL significantly attenuated renal dysfunction, tubulointerstitial fibrosis, and inflammation. Clinically, baseline-adjusted robust ANCOVA showed that adjunctive FFL achieved a highly significant, adjusted 39.40% greater reduction in UACR compared to control (Geometric Mean Ratio [GMR] = 0.60; 95% CI: 0.40-0.90; p = 0.01), which was validated under ITT-ANCOVA sensitivity analysis (adjusted 32.18% greater UACR reduction; GMR = 0.67; 95% CI: 0.48-0.93; p = 0.01). Crucially, eGFR remained stable and preserved over 12 weeks (PP adjusted GMR = 1.01, p = 0.74; ITT adjusted GMR = 1.01, p = 0.78). FFL also significantly lowered baseline-adjusted LDL (GMR = 0.85; 95% CI: 0.76-0.95; p < 0.01) with a baseline-dependent response maximizing at a 24.28% reduction in patients with baseline dyslipidemia (p < 0.01), while displaying preliminary, exploratory glycemic signals. No serious adverse events or significant potassium elevations occurred. CONCLUSION: Standardized marine FFL is a safe, well-tolerated adjunctive therapy that reduces albuminuria and dyslipidemia while preserving stable renal hemodynamics over 12 weeks.",
         "authors": [
-          "Ikenouchi Ken",
-          "Suzukawa Rena",
-          "Inaba Shunsuke",
-          "Takahashi Daiei",
-          "Mori Takayasu",
-          "Iimori Soichiro",
-          "Sohara Eisei",
-          "Uchida Shinichi",
-          "Mandai Shintaro"
+          "Chen Cheng-Hsien",
+          "Chang Te-I",
+          "Chen Chun-You",
+          "Lu De-En",
+          "Chu Yen-Ling",
+          "Huang Nai-Jen",
+          "Cheng Chung-Yi",
+          "Chen Tso-Hsiao",
+          "Hsieh Hui-Ling",
+          "Liu Chung-Te"
+        ],
+        "journal": "Phytomedicine : international journal of phytotherapy and phytopharmacology",
+        "pub_date": "2026 Nov 25",
+        "pub_types": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "keywords": [
+          "Albuminuria",
+          "Diabetic kidney disease",
+          "Fucoxanthin",
+          "Oligo-fucoidan",
+          "Translational medicine",
+          "eGFR"
+        ],
+        "mesh_terms": [
+          "Diabetic Nephropathies",
+          "Animals",
+          "Male",
+          "Humans",
+          "Albuminuria",
+          "Female",
+          "Xanthophylls",
+          "Glomerular Filtration Rate",
+          "Carnitine",
+          "Polysaccharides",
+          "Mice",
+          "Middle Aged",
+          "Proof of Concept Study",
+          "Mice, Inbred C57BL"
+        ],
+        "doi": "10.1016/j.phymed.2026.158870",
+        "is_high_impact": false,
+        "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42966155/",
+        "fetched_at": "2026-11-30T20:54:41.837882"
+      },
+      {
+        "pmid": "43068823",
+        "title": "[Association between sodium-glucose co-transporter 2 inhibitors and mortality in cancer patients with coronary artery disease and type 2 diabetes].",
+        "abstract": "Objective: To evaluate the association between sodium-glucose co-transporter 2 inhibitors (SGLT2i) use and risks of all-cause mortality, cardiovascular mortality, and cancer mortality in cancer patients with coronary artery disease and type 2 diabetes. Methods: This is a multicenter, retrospective cohort study. The study included adult patients diagnosed with cancer and concomitant coronary artery disease and type2 diabetes at 82 hospitals in Tianjin between August 2017 and July 2025. Patients were grouped according to SGLT2i use after cancer diagnosis and matched in a 1∶1 ratio using propensity score matching. The primary outcome was all-cause mortality. Secondary outcomes included cardiovascular and cancer mortality. Cox proportional hazards models were used to evaluate the association between SGLT2i use and outcomes. Subgroup analyses were conducted according to age, sex, comorbidities (hypertension, heart failure, atrial fibrillation, and chronic kidney disease), and medication use (metformin and insulin). Restricted mean survival time (RMST) analysis was performed to quantify the survival benefits associated with SGLT2i. Results: A total of 18 383 patients, aged 70 (64, 76) years were included, and 9 408 (51.2%) were males. The SGLT2i group comprised 6 537 patients, and the non-SGLT2i group comprised 11 846 patients. After propensity score matching, each group comprised 4 784 patients. During a median follow-up of 995 days, 1 642 deaths (17.2%) were recorded. Multivariable Cox regression showed that SGLT2i use was associated with significantly lower risks of all-cause mortality (HR=0.398, 95%CI 0.357-0.444, P<0.01), cardiovascular mortality (HR=0.502, 95%CI 0.418-0.603, P<0.01), and cancer mortality (HR=0.263, 95%CI 0.209-0.330, P<0.01). Subgroup analyses showed that the association between SGLT2i use and reduced risk of all-cause mortality was stronger among patients younger than 65 years and those without hypertension or heart failure (all P for interaction<0.05). The RMST for all-cause mortality was significantly longer in the SGLT2i group than in the non-SGLT2i group over a 60-month horizon (RMST difference: 7.02 months, 95%CI 6.24-7.80, P<0.01; RMST ratio: 1.15, 95%CI 1.13-1.17, P<0.01). Conclusion: In patients with cancer and comorbid coronary artery disease and type 2 diabetes, SGLT2i use is significantly associated with reduced risks of all-cause mortality, cardiovascular mortality, and cancer mortality.",
+        "authors": [
+          "Zheng X Y",
+          "Tian X",
+          "Zhao Z Q",
+          "Chen K Y",
+          "Liu T"
+        ],
+        "journal": "Zhonghua xin xue guan bing za zhi",
+        "pub_date": "2026 Nov 24",
+        "pub_types": [
+          "Journal Article",
+          "Multicenter Study",
+          "English Abstract"
+        ],
+        "keywords": [],
+        "mesh_terms": [
+          "Humans",
+          "Diabetes Mellitus, Type 2",
+          "Coronary Artery Disease",
+          "Male",
+          "Neoplasms",
+          "Female",
+          "Aged",
+          "Sodium-Glucose Transporter 2 Inhibitors",
+          "Retrospective Studies",
+          "Middle Aged",
+          "Proportional Hazards Models"
+        ],
+        "doi": "10.3760/cma.j.cn112148-20260724-00468",
+        "is_high_impact": false,
+        "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43068823/",
+        "fetched_at": "2026-11-30T20:54:41.837940"
+      },
+      {
+        "pmid": "43085362",
+        "title": "Association between self-reported severe headache or migraine and mortality among chronic kidney disease patients with or without obesity in the United States: a retrospective cohort study using data from the National Health and Nutrition Examination Survey (NHANES) 1999-2004.",
+        "abstract": "OBJECTIVES: Migraine and chronic kidney disease (CKD) are both serious public health issues with increasing incidence and mortality rates each year, resulting in a heavy economic burden. While obesity is linked to both conditions, data on the association between migraine and mortality among CKD patients with or without obesity are limited. METHODS: This retrospective cohort study analyzed data from the National Health and Nutrition Examination Survey conducted from 1999 to 2004, involving 749 participants. The endpoint for the study was all-cause mortality, with follow-up to December 31, 2019. The association between self-reported severe headache or migraine and mortality was investigated employing the multivariable Cox proportional hazard regression, stratified by obesity status (Body Mass Index < 30 kg/m2 vs. ≥ 30 kg/m2).Results Among 749 CKD participants (mean age 46.5 years, 414 females), 177 had self-reported severe headache or migraine. Over a median follow-up of 204 months, 208 deaths occurred. Adjusted analysis showed higher mortality risk in CKD patients with self-reported severe headache or migraine (Hazard Ratio [HR] = 1.57, 95% CI: 1.14-2.16). This association was stronger in the obese group (HR = 3.03, 95% CI: 1.94-4.73) than in the non-obese group (HR = 0.89, 95% CI: 0.53-1.47). Significant multiplicative (p = 0.002) and additive interactions (relative excess risk due to interaction [RERI] = 1.04, 95% CI: 0.33-1.76; attributable proportion due to interaction [AP] = 0.64, 95% CI: 0.31-0.97) were observed.Conclusions Self-reported severe headache or migraine was significantly associated with mortality in CKD patients, particularly in the obese population. Further prospective studies are needed to validate these findings.",
+        "authors": [
+          "Li Qishu",
+          "Huang Yaoling"
         ],
         "journal": "Renal failure",
         "pub_date": "2026 Dec",
         "pub_types": [
-          "Journal Article",
-          "Comparative Study"
-        ],
-        "keywords": [
-          "Urate-lowering agents",
-          "dotinurad",
-          "glomerular filtration rate",
-          "hyperuricemia",
-          "urate transporter 1"
-        ],
-        "mesh_terms": [
-          "Humans",
-          "Glomerular Filtration Rate",
-          "Benzbromarone",
-          "Allopurinol",
-          "Retrospective Studies",
-          "Hyperuricemia",
-          "Uricosuric Agents",
-          "Female",
-          "Male",
-          "Middle Aged",
-          "Benzothiazoles",
-          "Uric Acid",
-          "Aged",
-          "Renal Insufficiency, Chronic",
-          "Disease Progression",
-          "Gout Suppressants",
-          "Kidney"
-        ],
-        "doi": "10.1080/0886022X.2026.2761131",
-        "is_high_impact": false,
-        "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43068965/",
-        "fetched_at": "2026-11-23T19:55:32.066258"
-      },
-      {
-        "pmid": "43037698",
-        "title": "Deconstructing ERAS: A nomogram for predicting short- to intermediate-term stone recurrence after PCNL.",
-        "abstract": "Although percutaneous nephrolithotomy (PCNL) is highly effective for managing complex renal calculi, postoperative recurrence remains a substantial clinical challenge. Enhanced Recovery After Surgery (ERAS) protocols consistently improve short-term perioperative outcomes; however, their potential relationship with subsequent stone recurrence remains poorly understood. This retrospective cohort study, conducted between January and June 2023, evaluated 200 patients undergoing PCNL. We aimed to determine whether specific ERAS components were associated with short- to intermediate-term recurrence and to develop an exploratory nomogram for postoperative risk stratification. The standard ERAS pathway was deconstructed into 10 dichotomous variables. The primary composite outcome was new stone formation or clinically significant residual fragment growth occurring 6 to 24 months postoperatively. The overall recurrence rate was 31.0%. Following backward stepwise multivariable logistic regression, five independent predictors were retained in the final model: metabolic syndrome (OR 4.053), stone surface area (OR 1.004), preoperative counseling (OR 0.163), opioid-free anesthesia (OR 0.256), and early tube removal (OR 0.050, functioning as a prognostic proxy for an uncomplicated surgical course). The resulting nomogram demonstrated promising internal discrimination, yielding an area under the curve of 0.939, alongside acceptable internal calibration via bootstrap resampling. Decision curve analysis suggested potential net clinical utility. In conclusion, the prognostic relevance of ERAS in PCNL relies upon specific clinical components rather than the generalized protocol. This preliminary nomogram provides an individualized tool to assist in postoperative risk stratification and hypothesis generation for future prospective validation.",
-        "authors": [
-          "He Qiushi",
-          "Jiang Zhiwei",
-          "Yu Jie",
-          "Li Guoxiang",
-          "Huang Qingfeng",
-          "Hao Zongyao"
-        ],
-        "journal": "Urolithiasis",
-        "pub_date": "2026 Nov 16",
-        "pub_types": [
           "Journal Article"
         ],
         "keywords": [
-          "ERAS",
-          "Nomogram",
-          "Opioid-free anesthesia",
-          "Percutaneous nephrolithotomy",
-          "Stone recurrence"
-        ],
-        "mesh_terms": [
-          "Humans",
-          "Nomograms",
-          "Nephrolithotomy, Percutaneous",
-          "Recurrence",
-          "Retrospective Studies",
-          "Female",
-          "Kidney Calculi",
-          "Male",
-          "Middle Aged",
-          "Adult",
-          "Risk Assessment"
-        ],
-        "doi": "10.1007/s00240-026-02084-0",
-        "is_high_impact": false,
-        "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43037698/",
-        "fetched_at": "2026-11-23T19:55:32.066321"
-      },
-      {
-        "pmid": "43063084",
-        "title": "Effect modification of the association between vancomycin trough concentration and acute kidney injury: A retrospective cohort study.",
-        "abstract": "Vancomycin exposure is associated with acute kidney injury (AKI), but the extent to which concomitant clinical factors modify this association remains uncertain. This study evaluated factors associated with vancomycin-related AKI and examined potential effect modification of the association between vancomycin trough concentration and AKI. This single-center retrospective cohort study used electronic health records of adults treated with vancomycin from January 2019 to June 2023. Factors associated with AKI were assessed using logistic regression, and interaction terms were used to evaluate whether the trough-AKI association differed according to selected comorbidities and concomitant medications. A systematic review and meta-analysis were also performed to place the cohort findings in the context of existing evidence. Among 1612 patients, 375 (23.2%) developed AKI. Higher vancomycin trough concentration, concomitant loop diuretic use, and concomitant piperacillin/tazobactam (PIP/TAZ) use were independently associated with AKI. Statistically significant interactions with trough concentration were observed for PIP/TAZ, chronic kidney disease, hypertension, and angiotensin-converting enzyme inhibitor/angiotensin-receptor blocker use (interaction P = .036, .023, .003, and .006, respectively). Compared with patients not receiving PIP/TAZ and with trough levels < 17 mg/L, the odds of AKI were higher among patients receiving PIP/TAZ with trough levels < 17 mg/L (odds ratio [OR]: 1.62, 95% CI: 1.42-1.85) and were highest among those receiving PIP/TAZ with trough levels ≥17 mg/L (OR: 2.03, 95% CI: 1.36-2.98). Among patients not receiving PIP/TAZ, trough levels ≥17 mg/L were associated with higher AKI odds (OR: 1.43, 95% CI: 1.26-1.63). Concomitant PIP/TAZ identified a population with increased AKI risk across trough strata, whereas the incremental association of a higher trough level was less apparent among PIP/TAZ users. These observational findings support individualized assessment of vancomycin exposure together with concurrent AKI risk factors and should not be interpreted as establishing a new therapeutic trough target.",
-        "authors": [
-          "Yang Ching-Shiang",
-          "Tseng Yu-Ling",
-          "Yin Chun-Hao",
-          "Wu Kuan-Sheng",
-          "Sy Cheng-Len",
-          "Chen Yao-Shen",
-          "Chen Jin-Shuen",
-          "Li Ying-Chun",
-          "Su Yi-Chia"
-        ],
-        "journal": "Medicine",
-        "pub_date": "2026 Nov 20",
-        "pub_types": [
-          "Journal Article"
-        ],
-        "keywords": [
-          "acute kidney injury",
-          "risk factor",
-          "trough level",
-          "vancomycin"
-        ],
-        "mesh_terms": [
-          "Humans",
-          "Vancomycin",
-          "Acute Kidney Injury",
-          "Retrospective Studies",
-          "Anti-Bacterial Agents",
-          "Female",
-          "Male",
-          "Middle Aged",
-          "Aged",
-          "Risk Factors",
-          "Piperacillin, Tazobactam Drug Combination"
-        ],
-        "doi": "10.1097/MD.0000000000051407",
-        "is_high_impact": false,
-        "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43063084/",
-        "fetched_at": "2026-11-23T19:55:32.066390"
-      },
-      {
-        "pmid": "42339507",
-        "title": "Reversible mitochondrial iron toxicity in Wolfram syndrome type 2 monogenic diabetes.",
-        "abstract": "CONTEXT: Wolfram syndrome type 2 (WS2) is a rare monogenic diabetes syndrome caused by CISD2 mutations. Its cellular pathophysiology remains poorly understood, and no targeted therapies exist. OBJECTIVE: To characterize the clinical phenotype and cellular pathophysiology of the largest WS2 cohort to date, and to evaluate a novel, mechanistically targeted pharmacological intervention. DESIGN: Observational cohort study paired with ex vivo functional cellular assays and a proof-of-concept pilot clinical intervention. SETTING: Multicenter academic and clinical institutions in Israel and the Palestinian territories. PATIENTS: Twenty-two patients from 11 unrelated Palestinian families presenting with atypical juvenile-onset diabetes and gastrointestinal bleeding. Patient-derived fibroblasts (n = 4) were utilized for functional assays. INTERVENTION(S): Fibroblasts and 2 patients were treated with a combination of the iron chelator deferiprone (DFP) and the antioxidant N-acetylcysteine (NAC). MAIN OUTCOME MEASURE(S): Clinical phenotype, CISD2 genetic analysis, mitochondrial labile iron (mLI) and reactive oxygen species (ROS) levels, organelle morphology, and preliminary clinical response (HbA1c, platelet aggregation). RESULTS: Patients were homozygous for a CISD2 c.109G>C founder mutation (carrier rate 1:40). The clinical phenotype was expanded to include prevalent psychiatric morbidity and congenital heart defects. Patient fibroblasts exhibited profound mitochondrial and endoplasmic reticulum damage, with increased mLI (+25%, P < .0001) and mROS (+28%, P < .0001). In vitro DFP-NAC treatment fully reversed these cellular anomalies. In a preliminary pilot study, 2 patients receiving DFP-NAC demonstrated improved reported glycemic control and corrected platelet aggregation. CONCLUSION: WS2 is an underdiagnosed monogenic diabetes driven by mitochondrial iron dysregulation and oxidative stress. Repurposing DFP-NAC reverses this toxicity, offering a strong mechanistic rationale for future clinical trials.",
-        "authors": [
-          "Cohen Amitay",
-          "Karmi Ola",
-          "Abdulhag Ulla Najwa",
-          "Klopstock Tehila",
-          "Sohn Yang-Sung",
-          "Lobel Orit",
-          "Abu Libdeh Abdulsalam",
-          "Lavi Eran",
-          "Wilchanski Michael",
-          "Abbasi Muntaser",
-          "Abdulhadi-Atwan Maha",
-          "Leibowitz Gil",
-          "Weinberg-Shukron Ariella",
-          "Renbaum Paul",
-          "Cabantchik Ioav Z",
-          "Levy-Lahad Ephrat",
-          "Mittler Ron",
-          "Nechushtai Rachel",
-          "Zangen David"
-        ],
-        "journal": "The Journal of clinical endocrinology and metabolism",
-        "pub_date": "2026 Nov 18",
-        "pub_types": [
-          "Journal Article",
-          "Observational Study",
-          "Multicenter Study"
-        ],
-        "keywords": [
-          "CISD2",
-          "Wolfram syndrome 2",
-          "iron chelation",
-          "mitochondrial dysfunction",
-          "monogenic diabetes",
-          "reactive oxygen species"
-        ],
-        "mesh_terms": [
-          "Humans",
-          "Female",
-          "Male",
-          "Mitochondria",
-          "Adolescent",
-          "Child",
-          "Adult",
-          "Membrane Proteins",
-          "Iron",
-          "Hearing Loss, Sensorineural",
-          "Fibroblasts",
-          "Young Adult",
-          "Pilot Projects",
-          "Mutation",
-          "Reactive Oxygen Species",
-          "Phenotype",
-          "Wolfram Syndrome",
-          "Cohort Studies",
-          "Optic Atrophy",
-          "Aging, Premature",
-          "Mitochondrial Diseases"
-        ],
-        "doi": "10.1210/clinem/dgag250",
-        "is_high_impact": false,
-        "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42339507/",
-        "fetched_at": "2026-11-23T19:55:32.066499"
-      },
-      {
-        "pmid": "43063110",
-        "title": "Risk of major adverse cardiovascular events and all-cause mortality across chronic kidney disease stages: A population-based retrospective cohort study in South Korea.",
-        "abstract": "Chronic kidney disease (CKD) is associated with increased cardiovascular and all-cause mortality risk. However, few studies have assessed whether these risks vary across CKD stages in Asian populations. Using Korean National Health Insurance data (2016-2020), we analyzed a cohort of 51,352 individuals newly diagnosed with CKD. We compared incidence rates of major adverse cardiovascular events (MACE) and all-cause mortality across CKD stages. Model 1 adjusted for age and sex; Model 2, the primary adjusted model, additionally adjusted for income and health insurance coverage type. All covariates were ascertained on or before cohort entry. During follow-up, 9708 participants (18.9%) experienced MACE and 7091 (13.8%) died. Compared with stage 1 CKD, stage 5 CKD with dialysis was associated with higher hazards of MACE (Model 2 hazard ratio = 4.67; 95% confidence interval = 4.24-5.13) and all-cause mortality (hazard ratio = 5.61; 95% confidence interval = 4.94-6.38). The corresponding incidence rates were 26,148 MACE cases and 16,441 deaths per 100,000 person-years. Advanced CKD stages were associated with higher hazards of MACE and all-cause mortality after adjustment for baseline demographic and socioeconomic characteristics. Residual confounding by clinical characteristics remains possible.",
-        "authors": [
-          "Lee Yookyung",
-          "Lee Doo Woong",
-          "Lee Ye Seol",
-          "Jeong Sung Hoon",
-          "Kim Miji",
-          "Oh Hyunmi",
-          "Kim Soo Jin",
-          "Lee Hyang-Lim",
-          "Leigh Ja-Ho"
-        ],
-        "journal": "Medicine",
-        "pub_date": "2026 Nov 20",
-        "pub_types": [
-          "Journal Article"
-        ],
-        "keywords": [
+          "NHANES",
+          "Severe headache or migraine",
           "chronic kidney disease",
-          "major adverse cardiovascular events",
           "mortality",
-          "population",
-          "prognosis"
+          "obesity"
         ],
         "mesh_terms": [
           "Humans",
-          "Republic of Korea",
+          "Female",
+          "Retrospective Studies",
+          "Middle Aged",
           "Renal Insufficiency, Chronic",
-          "Cardiovascular Diseases",
-          "Female",
-          "Retrospective Studies",
           "Male",
-          "Middle Aged",
-          "Aged",
-          "Incidence",
-          "Risk Factors",
-          "Cause of Death",
+          "United States",
+          "Migraine Disorders",
+          "Obesity",
+          "Nutrition Surveys",
           "Adult",
-          "Proportional Hazards Models"
-        ],
-        "doi": "10.1097/MD.0000000000051602",
-        "is_high_impact": false,
-        "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43063110/",
-        "fetched_at": "2026-11-23T19:55:32.066568"
-      },
-      {
-        "pmid": "43042701",
-        "title": "Comparison of acute kidney injury after robot-assisted versus laparoscopic partial nephrectomy in high-risk patients: a retrospective cohort study.",
-        "abstract": "BACKGROUND: Whether robot-assisted partial nephrectomy (RAPN) reduces acute kidney injury (AKI) compared with laparoscopic partial nephrectomy (LPN) in patients with limited renal reserve remains uncertain. We compared early AKI and six-month renal outcomes between approaches in high-risk patients. METHODS: This single-center retrospective cohort study included adult patients with solitary kidney, documented CKD, or preoperative estimated glomerular filtration rate (eGFR) <60 mL/min/1.73 m2 who underwent laparoscopic or robotic-assisted partial nephrectomy between October 2015 and December 2023. Stabilized inverse probability of treatment weighting (IPTW) adjusted for measured baseline differences. The primary outcome was creatinine-defined AKI within 24 h after surgery. Secondary outcomes included AKI stage, intensive care unit (ICU) admission, length of stay, non-AKI complications, and 6-month renal function postoperatively. Sensitivity analyses restricted the cohort to 2021-2023 or applied overlap weighting. RESULTS: Among 227 patients, 76 underwent robotic-assisted partial nephrectomy and 151 underwent laparoscopic partial nephrectomy. After IPTW, 24-hour AKI occurred in 32.4% versus 26.9% (odds ratio [OR] 1.30, 95% confidence interval [CI] 0.68-2.49; p = 0.425). AKI stage (common OR 1.27, 95% CI 0.70-2.31; p = 0.435) and ICU admission (20.0% vs 18.1%; p = 0.740) were similar. Operative duration was longer with RAPN (median difference 20.9 min; p < 0.001), whereas clamp time and blood loss were comparable. Postoperative length of stay was 4 versus 5 days (p = 0.058). Six-month eGFR was lower after RAPN (45.9 vs 51.0 mL/min/1.73 m2; median difference -5.1, 95% CI -9.5 to -0.7; p = 0.022), but percentage eGFR decline did not differ (p = 0.299). A > 20% decline occurred in 19.3% versus 9.3% (OR 2.33, 95% CI 1.00-5.45; p = 0.050). The primary AKI finding was consistent in sensitivity analyses. CONCLUSION: In high-risk patients, robotic-assisted partial nephrectomy was not associated with a lower incidence or severity of 24-hour postoperative creatinine-defined AKI compared with LPN. Six-month renal findings were exploratory and warrant confirmation.",
-        "authors": [
-          "Zhang Yu-Xiu",
-          "Gao Xue-Qi",
-          "Zhang Hao-Dong",
-          "Gao Yang",
-          "Kong Hao"
-        ],
-        "journal": "Annals of medicine",
-        "pub_date": "2026 Dec",
-        "pub_types": [
-          "Journal Article",
-          "Comparative Study"
-        ],
-        "keywords": [
-          "Acute kidney injury",
-          "chronic kidney disease",
-          "laparoscopic partial nephrectomy",
-          "robot-assisted partial nephrectomy",
-          "solitary kidney"
-        ],
-        "mesh_terms": [
-          "Humans",
-          "Nephrectomy",
-          "Retrospective Studies",
-          "Acute Kidney Injury",
-          "Female",
-          "Laparoscopy",
-          "Robotic Surgical Procedures",
-          "Male",
-          "Middle Aged",
-          "Aged",
-          "Postoperative Complications",
-          "Glomerular Filtration Rate",
-          "Length of Stay",
+          "Self Report",
+          "Headache",
+          "Proportional Hazards Models",
+          "Body Mass Index",
           "Risk Factors",
-          "Treatment Outcome",
-          "Kidney Neoplasms"
-        ],
-        "doi": "10.1080/07853890.2026.2764383",
-        "is_high_impact": false,
-        "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43042701/",
-        "fetched_at": "2026-11-23T19:55:32.066644"
-      },
-      {
-        "pmid": "43043482",
-        "title": "Regional disparities in clinicopathological characteristics and overall survival after radical nephroureterectomy for upper tract urothelial carcinoma: a multi-institutional cohort study across European and Taiwanese centers.",
-        "abstract": "BACKGROUND AND OBJECTIVES: Upper tract urothelial carcinoma (UTUC) shows marked geographic variation, partly driven by differences in carcinogenic exposures such as smoking and region-specific environmental toxins. These factors may influence tumour characteristics and outcomes. We assessed whether clinicopathologic features and survival differ between patients treated with radical nephroureterectomy (RNU) at European and Taiwanese centres.  METHODS: Data from patients who underwent RNU at 29 centres across Europe and Taiwan were collected. Variable selection for multivariable analysis was performed via LASSO, followed by an adjusted Cox proportional hazards model to identify independent predictors of overall survival (OS). One-to-one propensity score matching (PSM) was applied to balance confounders prior to Kaplan-Meier and restricted mean survival time analyses. KEY FINDINGS AND LIMITATIONS: A total of 2634 patients were included (European: n=2036; Taiwanese: n=598). Taiwanese patients were more often female, had better ECOG performance status, were more frequently never-smokers, had lower clinical T stage, smaller tumours, and more frequently low-grade disease. Treatment patterns also differed, with higher rates of lymphadenectomy and adjuvant chemotherapy in Taiwan, less frequent lymphadenectomy in Europe, and higher positive surgical margin rates in Taiwan. In multivariable analysis, region was not independently associated with OS (HR 1.16, 95% CI 0.95-1.41; p=0.15). Independent predictors of worse OS included older age, worse ECOG, advanced pT stage, nodal involvement, and lymphovascular invasion. OS remained comparable between groups after PSM.  CONCLUSION AND CLINICAL IMPLICATIONS: Despite substantial differences in baseline patient characteristics and treatment patterns, geographic region was not independently associated with OS. Outcomes after RNU appear to be primarily determined by established patient- and tumour-level prognostic factors rather than by geographic origin per se. In this study, we compared patients with upper tract urothelial carcinoma treated in Europe and Taiwan. Although patients in Taiwan had smaller tumours and were generally in better overall health, survival outcomes were similar among comparable patients. These findings suggest that prognosis is driven more by individual patient and tumour characteristics than by geographic differences.",
-        "authors": [
-          "Miszczyk Marcin",
-          "Yu Chin-Chin",
-          "Roessler Navid",
-          "Gontero Paolo",
-          "Soria Francesco",
-          "Tomasik Bartłomiej",
-          "Pradere Benjamin",
-          "Ferro Matteo",
-          "N'Dow James",
-          "Shariat Shahrokh F",
-          "D'Andrea David",
-          "Tsai Yao-Chou"
-        ],
-        "journal": "World journal of urology",
-        "pub_date": "2026 Nov 17",
-        "pub_types": [
-          "Journal Article",
-          "Multicenter Study",
-          "Observational Study"
-        ],
-        "keywords": [
-          "Europe",
-          "Geographic variation",
-          "Overall survival",
-          "Radical nephroureterectomy",
-          "Taiwan",
-          "Upper tract urothelial carcinoma"
-        ],
-        "mesh_terms": [
-          "Aged",
-          "Female",
-          "Humans",
-          "Male",
-          "Middle Aged",
-          "Carcinoma, Transitional Cell",
-          "Cohort Studies",
-          "Europe",
-          "Kidney Neoplasms",
-          "Nephroureterectomy",
-          "Survival Rate",
-          "Taiwan",
-          "Ureteral Neoplasms"
-        ],
-        "doi": "10.1007/s00345-026-06867-3",
-        "is_high_impact": false,
-        "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43043482/",
-        "fetched_at": "2026-11-23T19:55:32.066718"
-      },
-      {
-        "pmid": "42979794",
-        "title": "Rituximab combined with low-dose, short-course glucocorticoids versus standard glucocorticoid therapy in adults with newly diagnosed minimal change disease: A retrospective cohort study.",
-        "abstract": "PURPOSE: To evaluate the efficacy and safety of rituximab (RTX) combined with low-dose, short-course glucocorticoids (GC) in adults with newly diagnosed minimal change disease (MCD). METHODS: We retrospectively analyzed 45 adults with newly diagnosed MCD. The RTX group (n=20) received RTX (1 g on days 1 and 15) plus low-dose methylprednisolone (0.25-0.30 mg/kg/day for 3 months). The GC group (n=25) received standard full-dose GCs. Remission rates, relapse rates within 12 months, laboratory parameters, and adverse events were compared. RESULTS: Baseline characteristics were similar. Complete remission (CR) rates were comparable (95% vs. 92%, P>0.05). The relapse rate within 12 months was significantly lower in the RTX group (15% vs. 56%, P=0.004). Serum albumin levels and lipid profiles improved in both groups; renal function remained stable. Cushingoid features were significantly less frequent in the RTX group (5% vs. 84%, P<0.001). No severe adverse events occurred. DISCUSSION: RTX combined with low-dose GCs achieved remission rates comparable to those of standard therapy, with fewer relapses and reduced GC-related toxicity. CONCLUSION: This RTX-based regimen may be a promising first-line alternative for selected patients with newly diagnosed MCD.",
-        "authors": [
-          "Liu Bingqing",
-          "Lin Rongrong",
-          "Lin Yuanjie",
-          "Xu Haishan"
-        ],
-        "journal": "Nephrologie & therapeutique",
-        "pub_date": "2026 Nov 17",
-        "pub_types": [
-          "Journal Article",
-          "Comparative Study",
-          "English Abstract"
-        ],
-        "keywords": [
-          "adverse drug reactions",
-          "glucocorticoids",
-          "minimal change disease",
-          "relapse",
-          "remission induction",
-          "rituximab"
-        ],
-        "mesh_terms": [
-          "Humans",
-          "Rituximab",
-          "Retrospective Studies",
-          "Female",
-          "Glucocorticoids",
-          "Male",
-          "Middle Aged",
-          "Adult",
-          "Nephrosis, Lipoid",
-          "Remission Induction",
-          "Drug Therapy, Combination",
-          "Methylprednisolone",
-          "Treatment Outcome",
-          "Recurrence",
           "Aged"
         ],
-        "doi": "10.1684/ndt.2026.203",
+        "doi": "10.1080/0886022X.2026.2764422",
         "is_high_impact": false,
-        "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42979794/",
-        "fetched_at": "2026-11-23T19:55:32.066791"
+        "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43085362/",
+        "fetched_at": "2026-11-30T20:54:41.838007"
+      },
+      {
+        "pmid": "43084613",
+        "title": "Survival and clinical outcomes of critically ill COVID-19 patients requiring invasive mechanical ventilation in Palestine: A multicenter retrospective cohort study.",
+        "abstract": "INTRODUCTION: Critically ill patients with COVID-19 often require invasive mechanical ventilation (IMV), which is associated with increased fatality rates. There is a lack of data on survival and outcomes in resource-limited settings such as Palestine. Therefore, this study aimed to determine the survival rate and clinical outcomes of COVID-19 patients requiring invasive mechanical ventilation in Palestinian intensive care units (ICUs) and to explore clinical factors associated with mortality in this critically ill cohort. MATERIALS AND METHODS: We conducted a multicenter retrospective cohort study of all adult COVID-19 patients requiring invasive mechanical ventilation and hospitalized in the intensive care units (ICUs) of three prominent Palestinian hospitals from August 1, 2020, to April 30, 2021. We rigorously extracted comprehensive data on demographic, clinical, laboratory, treatment, and outcome characteristics from patients' medical records. RESULTS: Of the 150 patients necessitating invasive mechanical ventilation, only 13 (8.7%) survived to hospital discharge. Younger age was associated with survival in univariable analysis (OR = 0.948, p = 0.006). Coronary artery disease was more frequent among non-survivors (p = 0.041), and peak creatinine levels were significantly higher among non-survivors (p = 0.008). In univariable analysis, pressure-control ventilation mode (OR = 4.416, p = 0.022), lower minimum FiO2 (OR = 0.883, p = 0.001), and lower minimum inspiratory pressure (OR = 0.478, p = 0.010) were associated with survival. These results should be interpreted with caution, as they most likely reflect variations in disease severity and underlying lung mechanics rather than a direct effect of the ventilation mode. Remdesivir use was associated with higher odds of survival in univariable analysis (OR = 5.783, p = 0.004). The median duration of invasive mechanical ventilation (IMV) was 15 days for survivors compared to 6 days for non-survivors (p < 0.001). Survivors had a longer IMV duration, reflecting a prolonged clinical course rather than a causal effect. The median length of stay in the intensive care unit (ICU) was 27 days for survivors versus 11 days for non-survivors. Acute kidney injury (60.7%) and cardiovascular complications (45.3%) were associated with worse outcomes. Tracheostomy was more frequently observed among survivors in univariable analysis. Morbid obesity was associated with survival in univariable analysis. CONCLUSIONS: The survival rate among critically ill COVID-19 patients requiring invasive mechanical ventilation in Palestine was very low. Survival was associated with younger age and lower peak creatinine levels, while acute kidney injury and cardiovascular complications were associated with worse outcomes. Given the retrospective design and small number of survivors, these associations should be interpreted as exploratory rather than independent predictors of survival. These findings highlight the challenges of managing critically ill patients during a pandemic in a resource-constrained healthcare system and the importance of strengthening critical care capacity and preparedness for future health emergencies.",
+        "authors": [
+          "Alkaissi Aidah",
+          "Assi Fadi",
+          "Sadaqa Wael",
+          "Said Nizar B",
+          "Al Ghool Ibrahim",
+          "Hayek Mohammed",
+          "Qadous Shurouq",
+          "Hirzallah Fatemah",
+          "Ishtieh Samah"
+        ],
+        "journal": "PloS one",
+        "pub_date": "2026",
+        "pub_types": [
+          "Journal Article",
+          "Multicenter Study"
+        ],
+        "keywords": [],
+        "mesh_terms": [
+          "Humans",
+          "Respiration, Artificial",
+          "Retrospective Studies",
+          "Critical Illness",
+          "Female",
+          "Male",
+          "Middle Aged",
+          "COVID-19",
+          "Middle East",
+          "Intensive Care Units",
+          "Aged",
+          "Adult",
+          "SARS-CoV-2",
+          "Survival Rate"
+        ],
+        "doi": "10.1371/journal.pone.0363144",
+        "is_high_impact": false,
+        "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43084613/",
+        "fetched_at": "2026-11-30T20:54:41.838093"
+      },
+      {
+        "pmid": "43076936",
+        "title": "Acute cardiac events and pneumonia are associated with the highest perioperative mortality after radical prostatectomy: analysis of reimbursement codes of > 400,000 in-hospital cases using German total population data from 2006 to 2022.",
+        "abstract": "BACKGROUND: Our aim was to analyze the correlation between mortality and distinct postoperative complications and to assess the mortality depending on the postoperative course. METHODS: In this retrospective cohort study, we analyzed the nationwide DRG-Database of the German Federal Statistical Office (Destatis) from 2006 to 2022 and included all cases of radical prostatectomy. Additionally, all possible codes for complications and comorbidities were assessed. RESULTS: A total of 446,636 cases of radical prostatectomy (RP) were analyzed. Overall, in-hospital mortality was stable at 0.13% (n = 577). The highest proportion of postoperative deaths on a single day occurred at the third day (n = 46), followed by the fifth (n = 34) and seventh day (n = 31). The overall rate of cases associated with potential complications was 30.4%. The highest rates were detected for codes associated with urinary tract complications (13.5%), followed by infections (11.6%), hemorrhage (11.3%), and other surgical complications (8.6%) (p < 0.05). The mortality rate (MR) for each complication category was highest for cases coded with cardiovascular (12.0%, Relative Risk (RR) 348.6) pneumonia (7.3%, RR 74.8) thromboembolic events (6.3%, RR 67.6) and cerebral complications (4.0%, RR 32.1) (p < 0.001). Single codes most highly associated with mortality were cardiac arrest (59.2%, RR 553.8), systemic thrombolysis (50.9%, RR 434.9) and severe acute respiratory distress syndrome (ARDS) (47.3%, RR 378.4). Cases coded with acute hemodialysis were associated with an elevated risk of postoperative mortality (MR = 36.5%, RR 341.9). Chronic dialysis cases were more often coded with a higher MR than non-dialysis cases (MR = 4.33%, RR = 34.9). CONCLUSION: A total of 30.4% of RP cases had at least one coded potential complication during the hospital stay. The most frequent codes for potential complications were codes associated with urinary tract-, infection-related, and hemorrhagic complications. Codes referring to potential cardiovascular and pulmonary complications were associated with the highest mortality risk. Codes for hemodialysis were also related to an increased risk of mortality.",
+        "authors": [
+          "Haak Lennard",
+          "Koch Rainer",
+          "Wild Johannes",
+          "Flegar Luka",
+          "Reimold Philipp",
+          "Huber Johannes",
+          "Groeben Christer"
+        ],
+        "journal": "World journal of urology",
+        "pub_date": "2026 Nov 24",
+        "pub_types": [
+          "Journal Article"
+        ],
+        "keywords": [
+          "Comorbidity",
+          "Complication",
+          "Mortality",
+          "Population-based analysis",
+          "Prostatectomy"
+        ],
+        "mesh_terms": [
+          "Humans",
+          "Male",
+          "Prostatectomy",
+          "Germany",
+          "Retrospective Studies",
+          "Postoperative Complications",
+          "Pneumonia",
+          "Hospital Mortality",
+          "Middle Aged",
+          "Aged",
+          "Prostatic Neoplasms",
+          "Acute Disease"
+        ],
+        "doi": "10.1007/s00345-026-06942-9",
+        "is_high_impact": false,
+        "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43076936/",
+        "fetched_at": "2026-11-30T20:54:41.838157"
+      },
+      {
+        "pmid": "43108300",
+        "title": "Adoption of a retroperitoneal access for robot-assisted partial nephrectomy after consolidated transperitoneal experience: perioperative outcomes and learning curve analysis in two surgeons.",
+        "abstract": "To describe the early adoption of retroperitoneal robot-assisted partial nephrectomy (r-RAPN) by two surgeons with established transperitoneal experience, and to explore temporal trends in operative and perioperative outcomes. Retrospective two-surgeon cohort study of the first 45 consecutive r-RAPN procedures for cT1a-cT1b posterior renal masses at two institutions, October 2024 to September 2026 (Surgeon 1, n = 22; Surgeon 2, n = 23). Trends were explored with Spearman's correlation and LOESS smoothing (span 0.65; pointwise 95% bootstrap bands). Change points were explored with segmented regression; inference used a permutation test that repeats the full knot search. CUSUM charts were descriptive only. No high grade complication was recorded in the series. Surgeon 1 had four minor complications (Clavien-Dindo I-II) and surgeon 2 had two low grade events. No positive surgical margin was recorded among evaluable specimens. Surgeon 1 treated more complex tumours (median R.E.N.A.L. score 8 vs. 5). Console time, with LOESS-fitted endpoints of 126 and 84 min, decreased non-significantly in Surgeon 1 (ρ = -0.41, p = 0.061) and was stable in Surgeon 2 (ρ = -0.09, p = 0.68). Warm ischaemia time showed no significant trend. No change point was statistically supported (permutation p ≥ 0.21). Length of stay decreased in Surgeon 1 (ρ = -0.62, p = 0.002). In two surgeons with established transperitoneal experience, early retroperitoneal RAPN was safe and feasible, with no positive margins in evaluable specimens. These exploratory, uncontrolled data do not establish equivalence with transperitoneal RAPN; a contemporaneous comparator is needed.",
+        "authors": [
+          "Feliciangeli Valeria",
+          "Montanaro Francesca",
+          "Pettenuzzo Greta",
+          "Caudana Filippo",
+          "Capozzi Damiano",
+          "Farullo Giuseppe",
+          "Veccia Alessandro",
+          "Agrò Enrico Finazzi",
+          "Antonelli Alessandro",
+          "Bertolo Riccardo",
+          "Albisinni Simone"
+        ],
+        "journal": "Journal of robotic surgery",
+        "pub_date": "2026 Nov 30",
+        "pub_types": [
+          "Journal Article"
+        ],
+        "keywords": [
+          "CUSUM",
+          "Learning curve",
+          "Partial nephrectomy",
+          "Retroperitoneal approach",
+          "Robot-assisted surgery",
+          "Warm ischaemia time"
+        ],
+        "mesh_terms": [
+          "Humans",
+          "Robotic Surgical Procedures",
+          "Nephrectomy",
+          "Learning Curve",
+          "Retroperitoneal Space",
+          "Female",
+          "Retrospective Studies",
+          "Male",
+          "Kidney Neoplasms",
+          "Middle Aged",
+          "Treatment Outcome",
+          "Surgeons",
+          "Aged",
+          "Clinical Competence",
+          "Peritoneum",
+          "Operative Time"
+        ],
+        "doi": "10.1007/s11701-026-04264-x",
+        "is_high_impact": false,
+        "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43108300/",
+        "fetched_at": "2026-11-30T20:54:41.838223"
+      },
+      {
+        "pmid": "41990459",
+        "title": "Estimated glomerular filtration rate slope and kidney outcomes in IgA nephropathy.",
+        "abstract": "BACKGROUND AND HYPOTHESIS: In IgA nephropathy (IgAN), early surrogate markers that reflect disease progression are critical for understanding long-term outcomes. While prior studies have suggested a potential role for estimated glomerular filtration rate (eGFR) slope, its validity as a surrogate endpoint requires further validation. We here investigated the association between longitudinal changes in eGFR and kidney outcomes in a large Japanese IgAN cohort. METHODS: Patients with biopsy-confirmed IgAN enrolled in the Japan IgA Nephropathy Cohort Study were analysed. Individual eGFR slopes were estimated using a linear mixed-effects model. The association between eGFR slope and a composite kidney outcome, defined as a ≥40% decline in eGFR or the initiation of kidney replacement therapy, was assessed using joint modeling of longitudinal and survival data, adjusting for clinical and histopathological covariates, including current eGFR levels. RESULTS: During a median follow-up of 6 years in 937 patients (mean age 39 years; 51% male), 78 patients (8.3%) reached the composite kidney endpoint. Joint modeling analysis demonstrated that a steeper decline in eGFR slope was significantly associated with a higher risk of adverse kidney outcomes [hazard ratio per 1-SD eGFR slope decrease (i.e. 0.31 mL/min/1.73 m2/year steeper decline), 1.82; P < .001]. The association remained statistically significant in sensitivity analyses restricted to patients who had already received treatment at baseline, although the effect size was modestly attenuated. Similar results were observed in an additional sensitivity analysis restricted to patients with at least five available eGFR measurements. CONCLUSION: Using joint modeling, we demonstrated that eGFR slope provides prognostic information beyond current eGFR levels in patients with IgAN. Our findings support the use of eGFR slope as a reliable surrogate endpoint for clinical trials and risk stratification in IgAN.",
+        "authors": [
+          "Sasaki Takaya",
+          "Tsuboi Nobuo",
+          "Koike Kentaro",
+          "Ueda Hiroyuki",
+          "Okabe Masahiro",
+          "Yokote Shinya",
+          "Shimizu Akihiro",
+          "Hirano Keita",
+          "Kawamura Tetsuya",
+          "Yokoo Takashi",
+          "Suzuki Yusuke"
+        ],
+        "journal": "Nephrology, dialysis, transplantation : official publication of the European Dialysis and Transplant Association - European Renal Association",
+        "pub_date": "2026 Nov 25",
+        "pub_types": [
+          "Journal Article"
+        ],
+        "keywords": [
+          "IgA nephropathy",
+          "eGFR slope",
+          "joint model",
+          "kidney outcome"
+        ],
+        "mesh_terms": [
+          "Humans",
+          "Glomerulonephritis, IGA",
+          "Glomerular Filtration Rate",
+          "Male",
+          "Female",
+          "Adult",
+          "Prognosis",
+          "Follow-Up Studies",
+          "Disease Progression",
+          "Kidney Function Tests",
+          "Middle Aged",
+          "Risk Factors",
+          "Survival Rate",
+          "Biomarkers"
+        ],
+        "doi": "10.1093/ndt/gfag089",
+        "is_high_impact": true,
+        "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/41990459/",
+        "fetched_at": "2026-11-30T20:54:41.838289"
+      },
+      {
+        "pmid": "43104418",
+        "title": "Development and internal validation of a nomogram to predict favorable stone-clearance outcome after supine mini-percutaneous nephrolithotomy for complex renal stones: a prospective single-center cohort study.",
+        "abstract": "BACKGROUND: Individualized prediction of a favorable stone-clearance outcome after supine mini-percutaneous nephrolithotomy (mini-PCNL) for complex renal stones remains challenging. Existing nephrolithometry systems quantify stone complexity but do not provide individualized probability estimates for this specific surgical setting. METHODS: This prospective single-center cohort study enrolled adults with complex renal stones who were candidates for PCNL. Of 213 enrolled patients, 150 ultimately underwent supine mini-PCNL. Favorable stone clearance was defined as complete absence of residual fragments or residual fragments measuring ≤ 4 mm on 4-week non-contrast computed tomography (NCCT) before any auxiliary treatment. Guy's Stone Score (GSS), stone surface area, and stone density were prespecified predictors. A multivariable logistic regression model was developed and internally validated using 1,000 bootstrap resamples. A prediction-model-specific sample-size assessment was performed after recruitment using the Riley framework and external evidence. RESULTS: At 4 weeks, 106/150 patients (70.7%) achieved the predefined favorable stone-clearance outcome, while 44/150 (29.3%) did not achieve favorable stone-clearance outcome. The full model had an apparent C-statistic of 0.784 and an optimism-corrected C-index of 0.774, with an optimism-corrected calibration intercept of 0.051 and slope of 0.941. The GSS-only model had an optimism-corrected C-index of 0.712. CONCLUSIONS: A three-parameter nomogram incorporating GSS, stone surface area, and stone density was developed with internal validation. Because the cohort was smaller than the conservative prediction-model-specific sample-size target, was single-center, and involved post-enrollment procedure selection, the model should be considered preliminary and requires external validation before routine clinical implementation. The study was registered retrospectively in the Pan African Clinical Trial Registry.",
+        "authors": [
+          "Abdelmalek Ahmed Mohamed",
+          "Anwar Amr Ahmed",
+          "Fathelbab Tarek Khalaf",
+          "Tawfiek Ehab Rifat"
+        ],
+        "journal": "BMC urology",
+        "pub_date": "2026 Nov 27",
+        "pub_types": [
+          "Journal Article",
+          "Validation Study"
+        ],
+        "keywords": [
+          "Complex renal stones",
+          "Favorable stone-clearance outcome",
+          "Guy's Stone Score",
+          "Internal validation",
+          "Nomogram",
+          "Prediction model",
+          "Stone density",
+          "Stone surface area",
+          "Supine mini-PCNL"
+        ],
+        "mesh_terms": [
+          "Humans",
+          "Nephrolithotomy, Percutaneous",
+          "Kidney Calculi",
+          "Prospective Studies",
+          "Nomograms",
+          "Female",
+          "Treatment Outcome",
+          "Male",
+          "Middle Aged",
+          "Cohort Studies",
+          "Supine Position",
+          "Adult"
+        ],
+        "doi": "10.1186/s12894-026-02420-x",
+        "is_high_impact": false,
+        "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43104418/",
+        "fetched_at": "2026-11-30T20:54:41.838345"
+      },
+      {
+        "pmid": "43108523",
+        "title": "Frequent Pattern Mining for Early Risk Signal Detection in Population Health Data: Nationwide Retrospective Cohort Study.",
+        "abstract": "BACKGROUND: Many diseases often develop through sequences of related conditions over time. Identifying how diagnoses occur over time may help detect early risk signals before severe outcomes arise. Clinically significant patterns are limited because many population-level studies focus on disease co-occurrence rather than the temporal order of diagnoses. OBJECTIVE: The study aimed to identify and validate temporal disease associations using frequent pattern mining and statistical validation techniques in a nationwide patient-record database. METHODS: We analyzed health records of 3,987,382 Finnish patients. The records were transformed into patient timelines by using the date on which the first record was entered into the database. To identify the most common patterns for each unique disease, we applied the frequent pattern growth algorithm using a minimum support of 5% of patients with the target disease and at least 5 patients. To validate each pattern, we applied a combination of relative risk (RR), a 95% CI, and relative width to measure precision. RESULTS: We identified several clinically interpretable temporal disease connections. For example, acute kidney failure was most strongly preceded by unspecified kidney failure (RR 15.13, 95% CI 14.24-16.07), chronic kidney disease (RR 11.02, 95% CI 10.53-11.54), and sepsis (RR 9.76, 95% CI 9.27-10.27). It was also grouped with heart failure-related combinations (RR 10.76, 95% CI 10.27-11.27). Diabetic foot ulcer with type 1 or type 2 diabetes was strongly associated with osteomyelitis, with an RR of 157.02 (95% CI 137.03-179.93) for type 1 and 84.84 (95% CI 77.07-93.39) for type 2. At the block level, cerebrovascular diseases were linked to hypertension (RR 2.47; 95% CI 2.44-2.49), atherosclerosis (RR 2.52; 95% CI 2.47-2.58), and dementia (RR 2.96; 95% CI 2.90-3.01). Drug poisoning patterns were also connected to psychiatric diagnoses, including mood disorders (RR 7.24, 95% CI 7.03-7.46) and combinations of alcohol and mood disorders (RR 18.25, 95% CI 17.51-19.01). The generated patterns and statistical measures are publicly available in a web interface for research purposes. CONCLUSIONS: Frequent pattern mining, when integrated with RR/CI and precision filtering, produces clinically interpretable temporal connections that can support hypothesis generation. External validation with other datasets and cohorts is essential.",
+        "authors": [
+          "Ratul Sazid Nur",
+          "Tuononen Jimi Patrik",
+          "Laatikainen Tiina",
+          "Fränti Pasi"
+        ],
+        "journal": "JMIR medical informatics",
+        "pub_date": "2026 Nov 26",
+        "pub_types": [
+          "Journal Article"
+        ],
+        "keywords": [
+          "\n          ",
+          "CI",
+          "FP-growth",
+          "disease pattern",
+          "disease progression",
+          "frequent pattern growth",
+          "medical data analysis",
+          "relative risk",
+          "relative width"
+        ],
+        "mesh_terms": [
+          "Humans",
+          "Retrospective Studies",
+          "Data Mining",
+          "Finland",
+          "Female",
+          "Male",
+          "Population Health",
+          "Risk Assessment",
+          "Aged",
+          "Middle Aged",
+          "Risk Factors",
+          "Algorithms"
+        ],
+        "doi": "10.2196/94284",
+        "is_high_impact": false,
+        "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/43108523/",
+        "fetched_at": "2026-11-30T20:54:41.838403"
+      },
+      {
+        "pmid": "42484092",
+        "title": "Serum hCG reference values in menopausal women across four immunoassay platforms: implications of renal function for clinical interpretation.",
+        "abstract": "OBJECTIVES: Most available data on human chorionic gonadotropin (hCG) elevations in menopausal women are derived from studies using Roche assays, with limited evidence across other immunoassay platforms. This study aimed to establish assay-specific reference values for hCG and evaluate the impact of age and renal function. METHODS: In this prospective study, 300 women were divided into five groups (n=60 each): perimenopausal (40-54 years), three postmenopausal age groups (55-69, 70-84, ≥85 years; all with estimated glomerular filtration rate [eGFR] ≥15 mL/min), and postmenopausal women with end-stage renal disease (ESRD; eGFR <15 mL/min). Serum hCG was measured on four automated platforms (Atellica® IM, Liaison® XL, Alinity® i, Roche cobas®). Reference thresholds were defined for each subgroup using the maximum observed hCG value. RESULTS: hCG levels correlated positively with age and gonadotropins and negatively with renal function. In women <55 years, values were consistently <5 IU/L. Among postmenopausal women (eGFR ≥15 mL/min), hCG concentrations were higher in those ≥85 years than in the 55-69 and 70-84 groups; however, this difference disappeared when analyses were restricted to women with preserved renal function (eGFR ≥60 mL/min). Reference values were therefore stratified according to renal function. Proposed cutoffs were 10 IU/L for eGFR ≥60 mL/min and 15 IU/L for eGFR 15-59 mL/min, regardless of the analytical method. In patients with eGFR <15 mL/min, assay-specific cutoffs ranged from 18 to 36 IU/L. CONCLUSIONS: Renal function is a major determinant of hCG elevation in menopausal women. Renal function-stratified reference thresholds improve the accuracy of clinical interpretation.",
+        "authors": [
+          "Bavoux Diane",
+          "Bouvier Damien",
+          "Puravet Antoine",
+          "Pereira Bruno",
+          "Durif Julie",
+          "Rozand Isabelle",
+          "Sapin Vincent",
+          "Oris Charlotte"
+        ],
+        "journal": "Clinical chemistry and laboratory medicine",
+        "pub_date": "2026 Nov 25",
+        "pub_types": [
+          "Journal Article"
+        ],
+        "keywords": [
+          "chronic kidney disease",
+          "human chorionic gonadotropin",
+          "immunoassay",
+          "postmenopausal women",
+          "reference values"
+        ],
+        "mesh_terms": [
+          "Humans",
+          "Female",
+          "Middle Aged",
+          "Reference Values",
+          "Immunoassay",
+          "Chorionic Gonadotropin",
+          "Aged",
+          "Adult",
+          "Menopause",
+          "Aged, 80 and over",
+          "Glomerular Filtration Rate",
+          "Prospective Studies",
+          "Kidney",
+          "Kidney Function Tests"
+        ],
+        "doi": "10.1515/cclm-2026-0704",
+        "is_high_impact": false,
+        "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42484092/",
+        "fetched_at": "2026-11-30T20:54:41.838471"
+      },
+      {
+        "pmid": "42139543",
+        "title": "Iron deficiency and risk of cardiovascular events in CKD: insights from the ASCEND-ND trial.",
+        "abstract": "AIMS: Iron deficiency occurs commonly in chronic kidney disease (CKD), but its association with heart failure and other cardiovascular (CV) outcomes, independent of anaemia, is not well defined. METHODS: We conducted a post-hoc analysis of the Anaemia Studies in CKD: Erythropoiesis via a Novel prolyl hydroxylase inhibitor Daprodustat-Non-Dialysis (ASCEND-ND) trial. We assessed the independent associations of transferrin saturation (TSAT) and ferritin levels with CV and mortality outcomes using time-updated multivariable Cox regression models. The primary outcome was heart failure hospitalization (HFH) or CV death. RESULTS: Among 3872 participants (median age 67 years, 56% women, median estimated glomerular filtration rate 18 mL/min/1.73 m2), those with lower TSAT were more likely to be women, have diabetes, atrial fibrillation, and a history of CV disease. In fully adjusted models (including haemoglobin), compared to TSAT >30-≤40%, time-updated TSAT ≤20% was associated with a two-fold higher risk of the primary outcome (hazard ratio [HR] 2.13, 95% confidence interval [CI] 1.62-2.80), with similar associations observed for HFH (HR 1.97, 95% CI 1.40-2.79) and for CV death (HR 2.19, 95% CI 1.45-3.29), as well as all-cause mortality (HR 1.60, 95% CI 1.25-2.03). Ferritin levels ≤100 ng/mL (vs >100 to ≤300 ng/mL) were not associated with a higher risk of any CV or mortality outcomes. CONCLUSIONS: Iron deficiency defined by low TSAT, but not low ferritin levels, is associated with increased risk of heart failure and CV death in CKD, independent of haemoglobin.",
+        "authors": [
+          "Neuen Brendon L",
+          "Lu Henri",
+          "Vaduganathan Muthiah",
+          "Ostrominski John W",
+          "Claggett Brian L",
+          "McCausland Finnian R",
+          "Cunningham Jonathan W",
+          "Wheeler David C",
+          "Jha Vivekanand",
+          "Singh Ajay K",
+          "McMurray John J V",
+          "Perkovic Vlado",
+          "Solomon Scott D"
+        ],
+        "journal": "European journal of heart failure",
+        "pub_date": "2026 Nov 30",
+        "pub_types": [
+          "Journal Article",
+          "Randomized Controlled Trial"
+        ],
+        "keywords": [
+          "Chronic kidney disease",
+          "Heart failure",
+          "Iron deficiency"
+        ],
+        "mesh_terms": [
+          "Humans",
+          "Female",
+          "Renal Insufficiency, Chronic",
+          "Aged",
+          "Male",
+          "Anemia, Iron-Deficiency",
+          "Cardiovascular Diseases",
+          "Ferritins",
+          "Heart Failure",
+          "Risk Factors",
+          "Transferrin",
+          "Glomerular Filtration Rate",
+          "Glycine",
+          "Middle Aged",
+          "Iron Deficiencies"
+        ],
+        "doi": "10.1093/ejhf/xuag171",
+        "is_high_impact": false,
+        "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/42139543/",
+        "fetched_at": "2026-11-30T20:54:41.838540"
+      },
+      {
+        "pmid": "41983553",
+        "title": "Parkinson disease imposes risk of kidney function decline.",
+        "abstract": "BACKGROUND AND HYPOTHESIS: Parkinson disease is associated with systemic complications, but its impact on kidney function in the general population remains unclear. This study examined whether Parkinson disease is associated with an increased risk of kidney function decline in a large population-based cohort. METHODS: This retrospective cohort study used nationwide claims data that were linked to health checkup records (April 2014-August 2024). Individuals were classified according to the presence or absence of Parkinson disease at baseline using International Classification of Diseases, 10th Revision codes. The primary outcome was a composite kidney outcome, defined as incident end-stage kidney disease, initiation of kidney replacement therapy, or a ≥30% decline in estimated glomerular filtration rate. RESULTS: In the overall cohort of 1 659 421 individuals, the median age was 68 years (IQR, 61-72) and 41.9% were men; 11 497 (0.7%) had Parkinson disease. Over a median follow-up of 1092 days (IQR, 631-1 520), 33 335 individuals reached the composite kidney outcome. Kaplan-Meier estimates showed a higher risk of the composite kidney outcome in individuals with Parkinson disease than in those without Parkinson disease (log-rank P < 0.001).In multivariable Cox models, Parkinson disease was independently associated with the composite kidney outcome [hazard ratio 1.91 (95% confidence interval 1.72-2.12)]. CONCLUSIONS: In this nationwide cohort, Parkinson disease was independently associated with subsequent kidney function decline. These findings support closer monitoring of kidney function in adults with Parkinson disease.",
+        "authors": [
+          "Mitsuno Ryunosuke",
+          "Kaneko Hidehiro",
+          "Suzuki Yuta",
+          "Ko Toshiyuki",
+          "Okada Akira",
+          "Nakayama Takashin",
+          "Azegami Tatsuhiko",
+          "Takeda Norifumi",
+          "Morita Hiroyuki",
+          "Fujiu Katsuhito",
+          "Yokoo Takashi",
+          "Yasunaga Hideo",
+          "Takeda Norihiko",
+          "Hayashi Kaori"
+        ],
+        "journal": "Nephrology, dialysis, transplantation : official publication of the European Dialysis and Transplant Association - European Renal Association",
+        "pub_date": "2026 Nov 25",
+        "pub_types": [
+          "Journal Article"
+        ],
+        "keywords": [
+          "Parkinson disease",
+          "end-stage kidney disease",
+          "kidney function decline",
+          "kidney replacement therapy"
+        ],
+        "mesh_terms": [
+          "Humans",
+          "Male",
+          "Parkinson Disease",
+          "Aged",
+          "Retrospective Studies",
+          "Female",
+          "Glomerular Filtration Rate",
+          "Middle Aged",
+          "Follow-Up Studies",
+          "Risk Factors",
+          "Prognosis",
+          "Kidney Failure, Chronic",
+          "Kidney Function Tests"
+        ],
+        "doi": "10.1093/ndt/gfag086",
+        "is_high_impact": true,
+        "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/41983553/",
+        "fetched_at": "2026-11-30T20:54:41.838605"
       }
     ],
-    "count": 11,
-    "search_date": "2026-11-23T19:55:32.066968",
+    "count": 16,
+    "search_date": "2026-11-30T20:54:41.838864",
     "days_back": 7
   }
 }

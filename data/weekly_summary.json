@@ -1,32 +1,34 @@
 {
-  "報告日期": "2026-11-23T19:55:32.571330",
+  "報告日期": "2026-11-30T20:54:42.345085",
   "報告週期": "過去 7 天",
   "執行摘要": {
-    "總文章數": 13,
-    "高影響力期刊文章數": 0,
+    "總文章數": 19,
+    "高影響力期刊文章數": 3,
     "主要發現": [
-      "本週熱門研究主題: cardiovascular (2篇), mortality (2篇), eGFR decline (2篇)",
-      "高品質證據: 1 篇 RCT, 0 篇統合分析"
+      "本週熱門研究主題: cardiovascular (6篇), mortality (5篇), heart failure (3篇)",
+      "高影響力期刊發表 3 篇，包括: Nephrology, dialysis, transplantation : official publication of the European Dialysis and Transplant Association - European Renal Association",
+      "高品質證據: 6 篇 RCT, 0 篇統合分析"
     ]
   },
   "分類統計": {
     "兒童腎臟學": {
-      "文章數": 2,
+      "文章數": 3,
       "高影響力期刊文章數": 0,
       "主要期刊": {
-        "Pediatric nephrology (Berlin, Germany)": 1,
-        "Pediatric research": 1
+        "Blood advances": 1,
+        "Prenatal diagnosis": 1,
+        "Thyroid : official journal of the American Thyroid Association": 1
       }
     },
     "成人腎臟學": {
-      "文章數": 11,
-      "高影響力期刊文章數": 0,
+      "文章數": 16,
+      "高影響力期刊文章數": 3,
       "主要期刊": {
-        "The Journal of clinical endocrinology and metabolism": 2,
-        "Medicine": 2,
+        "Nephrology, dialysis, transplantation : official publication of the European Dialysis and Transplant Association - European Renal Association": 3,
+        "Blood advances": 1,
         "European heart journal": 1,
-        "Journal of the American Heart Association": 1,
-        "Renal failure": 1
+        "Endocrine": 1,
+        "Phytomedicine : international journal of phytotherapy and phytopharmacology": 1
       }
     }
   },
@@ -34,486 +36,577 @@
     "熱門主題": [
       [
         "cardiovascular",
-        2
+        6
       ],
       [
         "mortality",
+        5
+      ],
+      [
+        "heart failure",
+        3
+      ],
+      [
+        "biomarker",
         2
       ],
       [
-        "eGFR decline",
-        2
+        "inflammation",
+        1
+      ],
+      [
+        "fibrosis",
+        1
       ],
       [
         "finerenone",
         1
       ],
       [
-        "oxidative stress",
+        "SGLT2 inhibitor",
+        1
+      ],
+      [
+        "eGFR decline",
+        1
+      ],
+      [
+        "hospitalization",
         1
       ]
     ],
     "趨勢關鍵詞": {
-      "治療方法": {
-        "finerenone": 1
+      "診斷技術": {
+        "biomarker": 2
       },
       "研究主題": {
-        "cardiovascular": 2,
-        "oxidative stress": 1
+        "cardiovascular": 6,
+        "heart failure": 3,
+        "inflammation": 1,
+        "fibrosis": 1
+      },
+      "治療方法": {
+        "finerenone": 1,
+        "SGLT2 inhibitor": 1
       },
       "臨床結局": {
-        "mortality": 2,
-        "eGFR decline": 2
+        "mortality": 5,
+        "eGFR decline": 1,
+        "hospitalization": 1
       }
     },
     "期刊分布": {
-      "The Journal of clinical endocrinology and metabolism": 2,
-      "Medicine": 2,
-      "Pediatric nephrology (Berlin, Germany)": 1,
-      "Pediatric research": 1,
+      "Nephrology, dialysis, transplantation : official publication of the European Dialysis and Transplant Association - European Renal Association": 3,
+      "Blood advances": 2,
+      "Prenatal diagnosis": 1,
+      "Thyroid : official journal of the American Thyroid Association": 1,
       "European heart journal": 1,
-      "Journal of the American Heart Association": 1,
+      "Endocrine": 1,
+      "Phytomedicine : international journal of phytotherapy and phytopharmacology": 1,
+      "Zhonghua xin xue guan bing za zhi": 1,
       "Renal failure": 1,
-      "Urolithiasis": 1,
-      "Annals of medicine": 1,
+      "PloS one": 1,
       "World journal of urology": 1,
-      "Nephrologie & therapeutique": 1
+      "Journal of robotic surgery": 1,
+      "BMC urology": 1,
+      "JMIR medical informatics": 1,
+      "Clinical chemistry and laboratory medicine": 1
     },
     "文章類型": {
-      "Journal Article": 13,
-      "Multicenter Study": 4,
-      "Observational Study": 3,
-      "Comparative Study": 3,
-      "Systematic Review": 1,
-      "Randomized Controlled Trial": 1,
-      "English Abstract": 1
+      "Journal Article": 19,
+      "Randomized Controlled Trial": 6,
+      "Multicenter Study": 3,
+      "English Abstract": 1,
+      "Validation Study": 1
     }
   },
   "重點文章": [
     {
-      "pmid": "40259794",
-      "標題": "Incident hyperkalaemia risk model in chronic kidney disease and diabetes: the FIDELITY programme.",
-      "期刊": "European heart journal",
-      "發表日期": "2026 Nov 23",
+      "pmid": "42096518",
+      "標題": "Preemptive assessment of self-care ability increases choice for peritoneal dialysis in patients with kidney failure.",
+      "期刊": "Nephrology, dialysis, transplantation : official publication of the European Dialysis and Transplant Association - European Renal Association",
+      "發表日期": "2026 Nov 25",
       "研究類型": "隨機對照試驗",
       "PICO": {
-        "P_族群": "chronic kidney disease and Type 2 diabetes at high risk of hyperkalaemia",
-        "I_介入": "strategies and mitigate hyperkalaemia in high-risk patients",
-        "C_對照": "placebo",
-        "O_結果": "new-onset hyperkalaemia (serum potassium >5"
+        "P_族群": "kidney failure",
+        "I_介入": "kidney replacement therapy (KRT)-targeted education using a shared decision-making approach",
+        "C_對照": "the control group [54",
+        "O_結果": "increases PD selection among patients with kidney failure"
       },
-      "中文摘要": "【研究目的】本隨機對照試驗旨在探討No tools are available for identifying patients with chronic kidney disease and Type 2 diabetes at high risk of hyperkalaemia. Using the FIDELITY pooled patient data set, a risk model for incident hyperkalaemia was developed and validated.\n\n【研究方法】The primary outcome was new-onset hyperkalaemia (serum potassium >5.5 mmol/L). Data from the placebo arm were used for derivation and from the finerenone arm for validation. An integer risk score was built and divided into low-, intermediate-, and high-risk hyperkalaemia categories.\n\n【主要結果】Seven baseline covariates (serum potassium >4.5 mmol/L, prior history of hyperkalaemia, no sodium-glucose co-transporter-2 inhibitor use, urine albumin-to-creatinine ratio >1000 mg/g, haemoglobin <12 g/dL, no thiazide-type diuretic use, and estimated glomerular filtration rate <45 mL/min/1.\n\n【結論】This integer risk score for new-onset hyperkalaemia in patients with chronic kidney disease and Type 2 diabetes could facilitate tailored treatment strategies and mitigate hyperkalaemia in high-risk patients.",
+      "中文摘要": "【研究背景】Peritoneal dialysis (PD) relies on the patients' efforts to conduct the procedure at home. Uncertainty about their ability to perform PD tasks may deter patients from choosing this modality.\n\n【研究方法】Patients with kidney failure approaching dialysis with no definite contraindications for PD were recruited and randomized to control or intervention group. Both groups received kidney replacement therapy (KRT)-targeted education using a shared decision-making approach.\n\n【主要結果】A total of 263 patients were recruited and followed for 45 [interquartile range (IQR: 33-51)] days. A significant higher rate of PD selection was demonstrated in the intervention group compared with the control group [54.6% (95% CI: 45.7%-63.4%) vs. 38.3% (95% CI: 30.1%-47.2%), P = .\n\n【結論】Preemptive assessment of self-care PD ability, which provides advance information on the feasibility of independent PD or the need for assisted PD, significantly increases PD selection among patients with kidney failure.",
       "結構化摘要": {
-        "背景": "AND AIMS: No tools are available for identifying patients with chronic kidney disease and Type 2 diabetes at high risk of hyperkalaemia. Using the FIDELITY pooled patient data set, a risk model for incident hyperkalaemia was developed and validated.",
-        "方法": "The primary outcome was new-onset hyperkalaemia (serum potassium >5.5 mmol/L). Data from the placebo arm were used for derivation and from the finerenone arm for validation. An integer risk score was built and divided into low-, intermediate-, and high-risk hyperkalaemia categories. Assessed efficacy outcomes included cardiovascular and kidney composites.",
-        "結果": "Seven baseline covariates (serum potassium >4.5 mmol/L, prior history of hyperkalaemia, no sodium-glucose co-transporter-2 inhibitor use, urine albumin-to-creatinine ratio >1000 mg/g, haemoglobin <12 g/dL, no thiazide-type diuretic use, and estimated glomerular filtration rate <45 mL/min/1.73 m2) were independently associated with new-onset hyperkalaemia and used for building the integer risk model. The risk scores for derivation and validation were accurate and well calibrated. The derived inte",
-        "結論": "This integer risk score for new-onset hyperkalaemia in patients with chronic kidney disease and Type 2 diabetes could facilitate tailored treatment strategies and mitigate hyperkalaemia in high-risk patients."
-      },
-      "相關趨勢": [
-        "治療方法: finerenone",
-        "研究主題: cardiovascular"
-      ],
-      "關鍵詞": [
-        "Chronic kidney disease",
-        "Finerenone",
-        "Hyperkalaemia",
-        "Risk score"
-      ],
-      "MeSH詞彙": [
-        "Humans",
-        "Hyperkalemia",
-        "Renal Insufficiency, Chronic",
-        "Diabetes Mellitus, Type 2",
-        "Female",
-        "Male",
-        "Risk Assessment",
-        "Middle Aged",
-        "Aged",
-        "Naphthyridines"
-      ],
-      "是否高影響力期刊": false,
-      "PubMed連結": "https://pubmed.ncbi.nlm.nih.gov/40259794/",
-      "DOI": "10.1093/eurheartj/ehaf258"
-    },
-    {
-      "pmid": "43063084",
-      "標題": "Effect modification of the association between vancomycin trough concentration and acute kidney injury: A retrospective cohort study.",
-      "期刊": "Medicine",
-      "發表日期": "2026 Nov 20",
-      "研究類型": "研究",
-      "PICO": {
-        "P_族群": "1612 patients, 375 (23",
-        "I_介入": "vancomycin from January 2019 to June 2023",
-        "C_對照": "patients not receiving PIP/TAZ and with trough levels < 17 mg/L",
-        "O_結果": "factors associated with vancomycin-related AKI and examined potential effect modification of the association between vancomycin trough concentration and AKI"
-      },
-      "中文摘要": "【主要結果】in the context of existing evidence. Among 1612 patients, 375 (23.2%) developed AKI. Higher vancomycin trough concentration, concomitant loop diuretic use, and concomitant piperacillin/tazobactam (PIP/TAZ) use were independently associated with AKI.",
-      "結構化摘要": {
-        "完整摘要": "Vancomycin exposure is associated with acute kidney injury (AKI), but the extent to which concomitant clinical factors modify this association remains uncertain. This study evaluated factors associated with vancomycin-related AKI and examined potential effect modification of the association between vancomycin trough concentration and AKI. This single-center retrospective cohort study used electronic health records of adults treated with vancomycin from January 2019 to June 2023. Factors associated with AKI were assessed using logistic regression, and interaction terms were used to evaluate whether the trough-AKI association differed according to selected comorbidities and concomitant medications. A systematic review and meta-analysis were also performed to place the cohort findings in the context of existing evidence. Among 1612 patients, 375 (23.2%) developed AKI. Higher vancomycin trough concentration, concomitant loop diuretic use, and concomitant piperacillin/tazobactam (PIP/TAZ) u"
+        "背景": "Peritoneal dialysis (PD) relies on the patients' efforts to conduct the procedure at home. Uncertainty about their ability to perform PD tasks may deter patients from choosing this modality. We conducted a randomized controlled trial to investigate the impact of preemptive evaluation of self-care PD ability on changing PD uptake.",
+        "方法": "Patients with kidney failure approaching dialysis with no definite contraindications for PD were recruited and randomized to control or intervention group. Both groups received kidney replacement therapy (KRT)-targeted education using a shared decision-making approach. Patients in the intervention group underwent additional self-care PD competency assessment, which was conducted by the same team of nephrologists and PD nurses, along with a close family member. Patients were followed until their ",
+        "結果": "A total of 263 patients were recruited and followed for 45 [interquartile range (IQR: 33-51)] days. A significant higher rate of PD selection was demonstrated in the intervention group compared with the control group [54.6% (95% CI: 45.7%-63.4%) vs. 38.3% (95% CI: 30.1%-47.2%), P = .008; risk difference = 16.3%, 95% CI: 4.4%-28.2%, P = .007] in the intention-to-treat analysis. Multivariable logistic analysis revealed that preemptive self-care PD competency assessment [Odds ratio (OR) = 2.04, 95%",
+        "結論": "Preemptive assessment of self-care PD ability, which provides advance information on the feasibility of independent PD or the need for assisted PD, significantly increases PD selection among patients with kidney failure."
       },
       "相關趨勢": [],
       "關鍵詞": [
-        "acute kidney injury",
-        "risk factor",
-        "trough level",
-        "vancomycin"
+        "assisted PD",
+        "kidney replacement therapy",
+        "peritoneal dialysis",
+        "self-care PD ability",
+        "shared-decision making"
       ],
       "MeSH詞彙": [
         "Humans",
-        "Vancomycin",
-        "Acute Kidney Injury",
-        "Retrospective Studies",
-        "Anti-Bacterial Agents",
+        "Peritoneal Dialysis",
         "Female",
         "Male",
+        "Self Care",
         "Middle Aged",
+        "Follow-Up Studies",
+        "Prognosis",
         "Aged",
-        "Risk Factors"
+        "Kidney Failure, Chronic"
       ],
-      "是否高影響力期刊": false,
-      "PubMed連結": "https://pubmed.ncbi.nlm.nih.gov/43063084/",
-      "DOI": "10.1097/MD.0000000000051407"
+      "是否高影響力期刊": true,
+      "PubMed連結": "https://pubmed.ncbi.nlm.nih.gov/42096518/",
+      "DOI": "10.1093/ndt/gfag105"
     },
     {
-      "pmid": "43063110",
-      "標題": "Risk of major adverse cardiovascular events and all-cause mortality across chronic kidney disease stages: A population-based retrospective cohort study in South Korea.",
-      "期刊": "Medicine",
-      "發表日期": "2026 Nov 20",
+      "pmid": "41990459",
+      "標題": "Estimated glomerular filtration rate slope and kidney outcomes in IgA nephropathy.",
+      "期刊": "Nephrology, dialysis, transplantation : official publication of the European Dialysis and Transplant Association - European Renal Association",
+      "發表日期": "2026 Nov 25",
       "研究類型": "研究",
       "PICO": {
-        "P_族群": "患有 Renal Insufficiency, Chronic, Cardiovascular Diseases 的病人",
-        "I_介入": "",
-        "C_對照": "stage 1 CKD",
-        "O_結果": "whether these risks vary across CKD stages in Asian populations"
+        "P_族群": "biopsy-confirmed IgAN enrolled in the Japan IgA Nephropathy Cohort Study",
+        "I_介入": "treatment at baseline",
+        "C_對照": "",
+        "O_結果": "using joint modeling of longitudinal and survival data"
       },
-      "中文摘要": "【摘要】Chronic kidney disease (CKD) is associated with increased cardiovascular and all-cause mortality risk. However, few studies have assessed whether these risks vary across CKD stages in Asian populations.",
+      "中文摘要": "【研究背景】AND HYPOTHESIS: In IgA nephropathy (IgAN), early surrogate markers that reflect disease progression are critical for understanding long-term outcomes. While prior studies have suggested a potential role for estimated glomerular filtration rate (eGFR) slope, its validity as a surrogate endpoint requi...\n\n【研究方法】Patients with biopsy-confirmed IgAN enrolled in the Japan IgA Nephropathy Cohort Study were analysed. Individual eGFR slopes were estimated using a linear mixed-effects model.\n\n【主要結果】During a median follow-up of 6 years in 937 patients (mean age 39 years; 51% male), 78 patients (8.3%) reached the composite kidney endpoint. Joint modeling analysis demonstrated that a steeper decline in eGFR slope was significantly associated with a higher risk of adverse kidney outcomes [hazard r...\n\n【結論】Using joint modeling, we demonstrated that eGFR slope provides prognostic information beyond current eGFR levels in patients with IgAN. Our findings support the use of eGFR slope as a reliable surrogate endpoint for clinical trials and risk stratification in IgAN.",
       "結構化摘要": {
-        "完整摘要": "Chronic kidney disease (CKD) is associated with increased cardiovascular and all-cause mortality risk. However, few studies have assessed whether these risks vary across CKD stages in Asian populations. Using Korean National Health Insurance data (2016-2020), we analyzed a cohort of 51,352 individuals newly diagnosed with CKD. We compared incidence rates of major adverse cardiovascular events (MACE) and all-cause mortality across CKD stages. Model 1 adjusted for age and sex; Model 2, the primary adjusted model, additionally adjusted for income and health insurance coverage type. All covariates were ascertained on or before cohort entry. During follow-up, 9708 participants (18.9%) experienced MACE and 7091 (13.8%) died. Compared with stage 1 CKD, stage 5 CKD with dialysis was associated with higher hazards of MACE (Model 2 hazard ratio = 4.67; 95% confidence interval = 4.24-5.13) and all-cause mortality (hazard ratio = 5.61; 95% confidence interval = 4.94-6.38). The corresponding incide"
+        "背景": "AND HYPOTHESIS: In IgA nephropathy (IgAN), early surrogate markers that reflect disease progression are critical for understanding long-term outcomes. While prior studies have suggested a potential role for estimated glomerular filtration rate (eGFR) slope, its validity as a surrogate endpoint requires further validation. We here investigated the association between longitudinal changes in eGFR and kidney outcomes in a large Japanese IgAN cohort.",
+        "方法": "Patients with biopsy-confirmed IgAN enrolled in the Japan IgA Nephropathy Cohort Study were analysed. Individual eGFR slopes were estimated using a linear mixed-effects model. The association between eGFR slope and a composite kidney outcome, defined as a ≥40% decline in eGFR or the initiation of kidney replacement therapy, was assessed using joint modeling of longitudinal and survival data, adjusting for clinical and histopathological covariates, including current eGFR levels.",
+        "結果": "During a median follow-up of 6 years in 937 patients (mean age 39 years; 51% male), 78 patients (8.3%) reached the composite kidney endpoint. Joint modeling analysis demonstrated that a steeper decline in eGFR slope was significantly associated with a higher risk of adverse kidney outcomes [hazard ratio per 1-SD eGFR slope decrease (i.e. 0.31 mL/min/1.73 m2/year steeper decline), 1.82; P < .001]. The association remained statistically significant in sensitivity analyses restricted to patients wh",
+        "結論": "Using joint modeling, we demonstrated that eGFR slope provides prognostic information beyond current eGFR levels in patients with IgAN. Our findings support the use of eGFR slope as a reliable surrogate endpoint for clinical trials and risk stratification in IgAN."
+      },
+      "相關趨勢": [],
+      "關鍵詞": [
+        "IgA nephropathy",
+        "eGFR slope",
+        "joint model",
+        "kidney outcome"
+      ],
+      "MeSH詞彙": [
+        "Humans",
+        "Glomerulonephritis, IGA",
+        "Glomerular Filtration Rate",
+        "Male",
+        "Female",
+        "Adult",
+        "Prognosis",
+        "Follow-Up Studies",
+        "Disease Progression",
+        "Kidney Function Tests"
+      ],
+      "是否高影響力期刊": true,
+      "PubMed連結": "https://pubmed.ncbi.nlm.nih.gov/41990459/",
+      "DOI": "10.1093/ndt/gfag089"
+    },
+    {
+      "pmid": "41983553",
+      "標題": "Parkinson disease imposes risk of kidney function decline.",
+      "期刊": "Nephrology, dialysis, transplantation : official publication of the European Dialysis and Transplant Association - European Renal Association",
+      "發表日期": "2026 Nov 25",
+      "研究類型": "研究",
+      "PICO": {
+        "P_族群": "Parkinson disease than in those without Parkinson disease (log-rank P < 0",
+        "I_介入": "",
+        "C_對照": "",
+        "O_結果": "a composite kidney outcome, defined as incident end-stage kidney disease, initiation of kidney replacement therapy, or a ≥30% decline in estimated glomerular filtration rate"
+      },
+      "中文摘要": "【研究目的】本世代研究旨在探討data that were linked to health checkup records (April 2014-August 2024). Individuals were classified according to the presence or absence of Parkinson disease at baseline using International Classification of Diseases, 10th Revision codes.\n\n【研究方法】This retrospective cohort study used nationwide claims data that were linked to health checkup records (April 2014-August 2024). Individuals were classified according to the presence or absence of Parkinson disease at baseline using International Classification of Diseases, 10th Revision codes.\n\n【主要結果】In the overall cohort of 1 659 421 individuals, the median age was 68 years (IQR, 61-72) and 41.9% were men; 11 497 (0.7%) had Parkinson disease. Over a median follow-up of 1092 days (IQR, 631-1 520), 33 335 individuals reached the composite kidney outcome.\n\n【結論】In this nationwide cohort, Parkinson disease was independently associated with subsequent kidney function decline. These findings support closer monitoring of kidney function in adults with Parkinson disease.",
+      "結構化摘要": {
+        "背景": "AND HYPOTHESIS: Parkinson disease is associated with systemic complications, but its impact on kidney function in the general population remains unclear. This study examined whether Parkinson disease is associated with an increased risk of kidney function decline in a large population-based cohort.",
+        "方法": "This retrospective cohort study used nationwide claims data that were linked to health checkup records (April 2014-August 2024). Individuals were classified according to the presence or absence of Parkinson disease at baseline using International Classification of Diseases, 10th Revision codes. The primary outcome was a composite kidney outcome, defined as incident end-stage kidney disease, initiation of kidney replacement therapy, or a ≥30% decline in estimated glomerular filtration rate.",
+        "結果": "In the overall cohort of 1 659 421 individuals, the median age was 68 years (IQR, 61-72) and 41.9% were men; 11 497 (0.7%) had Parkinson disease. Over a median follow-up of 1092 days (IQR, 631-1 520), 33 335 individuals reached the composite kidney outcome. Kaplan-Meier estimates showed a higher risk of the composite kidney outcome in individuals with Parkinson disease than in those without Parkinson disease (log-rank P < 0.001).In multivariable Cox models, Parkinson disease was independently as",
+        "結論": "In this nationwide cohort, Parkinson disease was independently associated with subsequent kidney function decline. These findings support closer monitoring of kidney function in adults with Parkinson disease."
+      },
+      "相關趨勢": [],
+      "關鍵詞": [
+        "Parkinson disease",
+        "end-stage kidney disease",
+        "kidney function decline",
+        "kidney replacement therapy"
+      ],
+      "MeSH詞彙": [
+        "Humans",
+        "Male",
+        "Parkinson Disease",
+        "Aged",
+        "Retrospective Studies",
+        "Female",
+        "Glomerular Filtration Rate",
+        "Middle Aged",
+        "Follow-Up Studies",
+        "Risk Factors"
+      ],
+      "是否高影響力期刊": true,
+      "PubMed連結": "https://pubmed.ncbi.nlm.nih.gov/41983553/",
+      "DOI": "10.1093/ndt/gfag086"
+    },
+    {
+      "pmid": "43108300",
+      "標題": "Adoption of a retroperitoneal access for robot-assisted partial nephrectomy after consolidated transperitoneal experience: perioperative outcomes and learning curve analysis in two surgeons.",
+      "期刊": "Journal of robotic surgery",
+      "發表日期": "2026 Nov 30",
+      "研究類型": "研究",
+      "PICO": {
+        "P_族群": "患有 Kidney Neoplasms 的病人",
+        "I_介入": "",
+        "C_對照": "5)",
+        "O_結果": "in Surgeon 1 (ρ = -0"
+      },
+      "中文摘要": "【摘要】To describe the early adoption of retroperitoneal robot-assisted partial nephrectomy (r-RAPN) by two surgeons with established transperitoneal experience, and to explore temporal trends in operative and perioperative outcomes.",
+      "結構化摘要": {
+        "完整摘要": "To describe the early adoption of retroperitoneal robot-assisted partial nephrectomy (r-RAPN) by two surgeons with established transperitoneal experience, and to explore temporal trends in operative and perioperative outcomes. Retrospective two-surgeon cohort study of the first 45 consecutive r-RAPN procedures for cT1a-cT1b posterior renal masses at two institutions, October 2024 to September 2026 (Surgeon 1, n = 22; Surgeon 2, n = 23). Trends were explored with Spearman's correlation and LOESS smoothing (span 0.65; pointwise 95% bootstrap bands). Change points were explored with segmented regression; inference used a permutation test that repeats the full knot search. CUSUM charts were descriptive only. No high grade complication was recorded in the series. Surgeon 1 had four minor complications (Clavien-Dindo I-II) and surgeon 2 had two low grade events. No positive surgical margin was recorded among evaluable specimens. Surgeon 1 treated more complex tumours (median R.E.N.A.L. score"
+      },
+      "相關趨勢": [],
+      "關鍵詞": [
+        "CUSUM",
+        "Learning curve",
+        "Partial nephrectomy",
+        "Retroperitoneal approach",
+        "Robot-assisted surgery",
+        "Warm ischaemia time"
+      ],
+      "MeSH詞彙": [
+        "Humans",
+        "Robotic Surgical Procedures",
+        "Nephrectomy",
+        "Learning Curve",
+        "Retroperitoneal Space",
+        "Female",
+        "Retrospective Studies",
+        "Male",
+        "Kidney Neoplasms",
+        "Middle Aged"
+      ],
+      "是否高影響力期刊": false,
+      "PubMed連結": "https://pubmed.ncbi.nlm.nih.gov/43108300/",
+      "DOI": "10.1007/s11701-026-04264-x"
+    },
+    {
+      "pmid": "42139543",
+      "標題": "Iron deficiency and risk of cardiovascular events in CKD: insights from the ASCEND-ND trial.",
+      "期刊": "European journal of heart failure",
+      "發表日期": "2026 Nov 30",
+      "研究類型": "隨機對照試驗",
+      "PICO": {
+        "P_族群": "3872 participants (median age 67 years, 56% women, median estimated glomerular filtration rate 18 mL/min/1",
+        "I_介入": "",
+        "C_對照": "TSAT >30-≤40%",
+        "O_結果": "heart failure hospitalization (HFH) or CV death"
+      },
+      "中文摘要": "【研究目的】本隨機對照試驗旨在探討Iron deficiency occurs commonly in chronic kidney disease (CKD), but its association with heart failure and other cardiovascular (CV) outcomes, independent of anaemia, is not well defined.\n\n【研究方法】We conducted a post-hoc analysis of the Anaemia Studies in CKD: Erythropoiesis via a Novel prolyl hydroxylase inhibitor Daprodustat-Non-Dialysis (ASCEND-ND) trial.\n\n【主要結果】Among 3872 participants (median age 67 years, 56% women, median estimated glomerular filtration rate 18 mL/min/1.73 m2), those with lower TSAT were more likely to be women, have diabetes, atrial fibrillation, and a history of CV disease.\n\n【結論】Iron deficiency defined by low TSAT, but not low ferritin levels, is associated with increased risk of heart failure and CV death in CKD, independent of haemoglobin.",
+      "結構化摘要": {
+        "方法": "We conducted a post-hoc analysis of the Anaemia Studies in CKD: Erythropoiesis via a Novel prolyl hydroxylase inhibitor Daprodustat-Non-Dialysis (ASCEND-ND) trial. We assessed the independent associations of transferrin saturation (TSAT) and ferritin levels with CV and mortality outcomes using time-updated multivariable Cox regression models. The primary outcome was heart failure hospitalization (HFH) or CV death.",
+        "結果": "Among 3872 participants (median age 67 years, 56% women, median estimated glomerular filtration rate 18 mL/min/1.73 m2), those with lower TSAT were more likely to be women, have diabetes, atrial fibrillation, and a history of CV disease. In fully adjusted models (including haemoglobin), compared to TSAT >30-≤40%, time-updated TSAT ≤20% was associated with a two-fold higher risk of the primary outcome (hazard ratio [HR] 2.13, 95% confidence interval [CI] 1.62-2.80), with similar associations obse",
+        "結論": "Iron deficiency defined by low TSAT, but not low ferritin levels, is associated with increased risk of heart failure and CV death in CKD, independent of haemoglobin."
       },
       "相關趨勢": [
         "研究主題: cardiovascular",
-        "臨床結局: mortality"
+        "研究主題: heart failure",
+        "臨床結局: mortality",
+        "臨床結局: hospitalization"
       ],
       "關鍵詞": [
-        "chronic kidney disease",
-        "major adverse cardiovascular events",
-        "mortality",
-        "population",
-        "prognosis"
+        "Chronic kidney disease",
+        "Heart failure",
+        "Iron deficiency"
       ],
       "MeSH詞彙": [
         "Humans",
-        "Republic of Korea",
+        "Female",
         "Renal Insufficiency, Chronic",
+        "Aged",
+        "Male",
+        "Anemia, Iron-Deficiency",
         "Cardiovascular Diseases",
-        "Female",
-        "Retrospective Studies",
-        "Male",
-        "Middle Aged",
-        "Aged",
-        "Incidence"
-      ],
-      "是否高影響力期刊": false,
-      "PubMed連結": "https://pubmed.ncbi.nlm.nih.gov/43063110/",
-      "DOI": "10.1097/MD.0000000000051602"
-    },
-    {
-      "pmid": "42359577",
-      "標題": "Low serum testosterone concentrations predict incident frailty in men with HIV.",
-      "期刊": "The Journal of clinical endocrinology and metabolism",
-      "發表日期": "2026 Nov 18",
-      "研究類型": "研究",
-      "PICO": {
-        "P_族群": "",
-        "I_介入": "",
-        "C_對照": "higher concentrations (hazard ratio [HR]: 2",
-        "O_結果": "by equilibrium dialysis"
-      },
-      "中文摘要": "【研究目的】本世代研究旨在探討To evaluate the associations of free T, total T, and sex hormone-binding globulin (SHBG) with incident frailty among MWH.\n\n【研究方法】Three hundred six nonfrail MWH (129 robust and 177 prefrail) with longitudinal frailty assessments from the Multicenter AIDS Cohort Study and Women's Interagency HIV Study Combined Cohort Study were enrolled. Incident frailty defined using the Fried frailty phenotype.\n\n【主要結果】Over a mean follow-up of 9.0 years, low free T (<54 pg/mL) and low total T (<300 ng/dL) were associated with higher risk of incident frailty compared with higher concentrations (hazard ratio [HR]: 2.49, 95% CI: 1.21-5.11; HR: 3.31, 95% CI: 1.26-8.68, respectively).\n\n【結論】Low T levels predict incident frailty in MWH. Assessment of androgen status may help identify men at increased frailty risk. Further investigations are warranted to assess the role of T therapy in frailty prevention.",
-      "結構化摘要": {
-        "目的": "To evaluate the associations of free T, total T, and sex hormone-binding globulin (SHBG) with incident frailty among MWH.",
-        "方法": "Three hundred six nonfrail MWH (129 robust and 177 prefrail) with longitudinal frailty assessments from the Multicenter AIDS Cohort Study and Women's Interagency HIV Study Combined Cohort Study were enrolled. Incident frailty defined using the Fried frailty phenotype. Free T, total T, and SHBG were measured, with free T assessed by equilibrium dialysis. Marginal structural models were used to estimate associations with frailty outcomes while accounting for time and related covariates.",
-        "結果": "Over a mean follow-up of 9.0 years, low free T (<54 pg/mL) and low total T (<300 ng/dL) were associated with higher risk of incident frailty compared with higher concentrations (hazard ratio [HR]: 2.49, 95% CI: 1.21-5.11; HR: 3.31, 95% CI: 1.26-8.68, respectively). Sex hormone-binding globulin concentrations were not consistently associated with frailty outcomes.",
-        "結論": "Low T levels predict incident frailty in MWH. Assessment of androgen status may help identify men at increased frailty risk. Further investigations are warranted to assess the role of T therapy in frailty prevention."
-      },
-      "相關趨勢": [],
-      "關鍵詞": [
-        "HIV",
-        "SHBG",
-        "frailty",
-        "testosterone"
-      ],
-      "MeSH詞彙": [
-        "Aged",
-        "Humans",
-        "Male",
-        "Middle Aged",
-        "Cohort Studies",
-        "Follow-Up Studies",
-        "Frailty",
-        "HIV Infections",
-        "Incidence",
-        "Longitudinal Studies"
-      ],
-      "是否高影響力期刊": false,
-      "PubMed連結": "https://pubmed.ncbi.nlm.nih.gov/42359577/",
-      "DOI": "10.1210/clinem/dgag252"
-    },
-    {
-      "pmid": "42339507",
-      "標題": "Reversible mitochondrial iron toxicity in Wolfram syndrome type 2 monogenic diabetes.",
-      "期刊": "The Journal of clinical endocrinology and metabolism",
-      "發表日期": "2026 Nov 18",
-      "研究類型": "研究",
-      "PICO": {
-        "P_族群": "2 patients were treated with a combination of the iron chelator deferiprone (DFP) and the antioxidant N-acetylcysteine (NAC)",
-        "I_介入": "a combination of the iron chelator deferiprone (DFP) and the antioxidant N-acetylcysteine (NAC)",
-        "C_對照": "",
-        "O_結果": "MEASURE(S): Clinical phenotype, CISD2 genetic analysis, mitochondrial labile iron (mLI) and reactive oxygen species (ROS) levels, organelle morphology, and preliminary clinical response (HbA1c, platel"
-      },
-      "中文摘要": "【研究目的】本世代研究旨在探討To characterize the clinical phenotype and cellular pathophysiology of the largest WS2 cohort to date, and to evaluate a novel, mechanistically targeted pharmacological intervention.\n\n【主要結果】Patients were homozygous for a CISD2 c.109G>C founder mutation (carrier rate 1:40). The clinical phenotype was expanded to include prevalent psychiatric morbidity and congenital heart defects.\n\n【結論】WS2 is an underdiagnosed monogenic diabetes driven by mitochondrial iron dysregulation and oxidative stress. Repurposing DFP-NAC reverses this toxicity, offering a strong mechanistic rationale for future clinical trials.",
-      "結構化摘要": {
-        "目的": "To characterize the clinical phenotype and cellular pathophysiology of the largest WS2 cohort to date, and to evaluate a novel, mechanistically targeted pharmacological intervention. DESIGN: Observational cohort study paired with ex vivo functional cellular assays and a proof-of-concept pilot clinical intervention. SETTING: Multicenter academic and clinical institutions in Israel and the Palestinian territories. PATIENTS: Twenty-two patients from 11 unrelated Palestinian families presenting with",
-        "結果": "Patients were homozygous for a CISD2 c.109G>C founder mutation (carrier rate 1:40). The clinical phenotype was expanded to include prevalent psychiatric morbidity and congenital heart defects. Patient fibroblasts exhibited profound mitochondrial and endoplasmic reticulum damage, with increased mLI (+25%, P < .0001) and mROS (+28%, P < .0001). In vitro DFP-NAC treatment fully reversed these cellular anomalies. In a preliminary pilot study, 2 patients receiving DFP-NAC demonstrated improved report",
-        "結論": "WS2 is an underdiagnosed monogenic diabetes driven by mitochondrial iron dysregulation and oxidative stress. Repurposing DFP-NAC reverses this toxicity, offering a strong mechanistic rationale for future clinical trials."
-      },
-      "相關趨勢": [
-        "研究主題: oxidative stress"
-      ],
-      "關鍵詞": [
-        "CISD2",
-        "Wolfram syndrome 2",
-        "iron chelation",
-        "mitochondrial dysfunction",
-        "monogenic diabetes",
-        "reactive oxygen species"
-      ],
-      "MeSH詞彙": [
-        "Humans",
-        "Female",
-        "Male",
-        "Mitochondria",
-        "Adolescent",
-        "Child",
-        "Adult",
-        "Membrane Proteins",
-        "Iron",
-        "Hearing Loss, Sensorineural"
-      ],
-      "是否高影響力期刊": false,
-      "PubMed連結": "https://pubmed.ncbi.nlm.nih.gov/42339507/",
-      "DOI": "10.1210/clinem/dgag250"
-    },
-    {
-      "pmid": "43045762",
-      "標題": "Risk factors for congenital anomalies of the kidney and urinary tract.",
-      "期刊": "Pediatric research",
-      "發表日期": "2026 Nov 17",
-      "研究類型": "系統性回顧",
-      "PICO": {
-        "P_族群": "",
-        "I_介入": "",
-        "C_對照": "",
-        "O_結果": "risk factors and assessed their robustness"
-      },
-      "中文摘要": "【研究背景】Congenital anomalies of the kidney and urinary tract (CAKUT) are a leading cause of pediatric renal failure. This study evaluated risk factors and assessed their robustness.\n\n【研究方法】PubMed, EMBASE, and Scopus searches yielded 33 studies (24 case-control, 9 cohort). Frequentist and Bayesian random-effects meta-analyses estimated associations between CAKUT and maternal/neonatal risks.\n\n【主要結果】Frequentist analysis identified increased risk for pre-pregnancy BMI 25.0-29.9 (OR, 1.24; 95% CI, 1.06-1.45), ≥30 (OR, 1.27; 95% CI, 1.07-1.51), and ≥25 kg/m² (OR, 1.24; 95% CI, 1.11-1.37). Maternal age <20 years was protective (OR, 0.61; 95% CI, 0.51-0.73).\n\n【結論】Confirming established risks and identifying novel associations, these findings identify maternal metabolic factors as consistent correlates of CAKUT and support their evaluation as potentially modifiable targets.",
-      "結構化摘要": {
-        "背景": "Congenital anomalies of the kidney and urinary tract (CAKUT) are a leading cause of pediatric renal failure. This study evaluated risk factors and assessed their robustness.",
-        "方法": "PubMed, EMBASE, and Scopus searches yielded 33 studies (24 case-control, 9 cohort). Frequentist and Bayesian random-effects meta-analyses estimated associations between CAKUT and maternal/neonatal risks.",
-        "結果": "Frequentist analysis identified increased risk for pre-pregnancy BMI 25.0-29.9 (OR, 1.24; 95% CI, 1.06-1.45), ≥30 (OR, 1.27; 95% CI, 1.07-1.51), and ≥25 kg/m² (OR, 1.24; 95% CI, 1.11-1.37). Maternal age <20 years was protective (OR, 0.61; 95% CI, 0.51-0.73). Other predictors included family history of CAKUT/kidney disease, maternal diabetes subtypes (type 1, type 2, pre-gestational, and gestational diabetes), preterm birth (OR, 1.59; 95% CI, 1.25-2.03), small-for-gestational-age (SGA), and large",
-        "結論": "Confirming established risks and identifying novel associations, these findings identify maternal metabolic factors as consistent correlates of CAKUT and support their evaluation as potentially modifiable targets. IMPACT: Current meta-analyses lack synthesis on novel CAKUT determinants (maternal exposures, comorbidities, gestational weight gain, extreme fetal weight) and Bayesian approaches, which are essential to robustly address heterogeneity in sparse data. Our frequentist analysis confirmed "
-      },
-      "相關趨勢": [],
-      "關鍵詞": [],
-      "MeSH詞彙": [],
-      "是否高影響力期刊": false,
-      "PubMed連結": "https://pubmed.ncbi.nlm.nih.gov/43045762/",
-      "DOI": "10.1038/s41390-026-05632-x"
-    },
-    {
-      "pmid": "43018048",
-      "標題": "Renal Insufficiency and Clinical Outcomes in Acute Ischemic Stroke With Large Infarct: A Prospective Cohort Analysis.",
-      "期刊": "Journal of the American Heart Association",
-      "發表日期": "2026 Nov 17",
-      "研究類型": "研究",
-      "PICO": {
-        "P_族群": "acute ischemic stroke and large infarct in a real-world setting",
-        "I_介入": "EVT plus standard medical treatment or standard medical treatment alone and were stratified by RI status",
-        "C_對照": "standard medical treatment",
-        "O_結果": ""
-      },
-      "中文摘要": "【研究目的】本世代研究旨在探討ed to investigate whether renal insufficiency (RI) modifies the effectiveness and safety of endovascular treatment (EVT) in patients with acute ischemic stroke and large infarct in a real-world setting.\n\n【研究方法】This study was a post hoc analysis of a prospective multicenter cohort study. RI was defined as an estimated glomerular filtration rate <90 mL/min per 1.73 m2 on admission.\n\n【主要結果】Among 745 patients with acute ischemic stroke and large infarct, 343 (46.0%) had RI and 490 (65.8%) underwent EVT. Compared with standard medical treatment, EVT was associated with improved functional outcomes (modified Rankin scale 0-3) in both the RI (adjusted odds ratio [OR] 2.55 [95% CI, 1.15-5.\n\n【結論】In patients with acute ischemic stroke and large infarct, EVT was associated with improved functional outcomes but a higher risk of hemorrhagic complications. We did not find statistically significant evidence of interaction between EVT and RI status for 90-day outcomes.",
-      "結構化摘要": {
-        "背景": "This study aimed to investigate whether renal insufficiency (RI) modifies the effectiveness and safety of endovascular treatment (EVT) in patients with acute ischemic stroke and large infarct in a real-world setting.",
-        "方法": "This study was a post hoc analysis of a prospective multicenter cohort study. RI was defined as an estimated glomerular filtration rate <90 mL/min per 1.73 m2 on admission. Patients were treated with EVT plus standard medical treatment or standard medical treatment alone and were stratified by RI status. The primary effectiveness outcome was favorable outcome (modified Rankin scale 0-3) at 90 days. Safety outcomes included symptomatic intracranial hemorrhage and 90-day mortality.",
-        "結果": "Among 745 patients with acute ischemic stroke and large infarct, 343 (46.0%) had RI and 490 (65.8%) underwent EVT. Compared with standard medical treatment, EVT was associated with improved functional outcomes (modified Rankin scale 0-3) in both the RI (adjusted odds ratio [OR] 2.55 [95% CI, 1.15-5.68], P=0.022) and the non-RI group (adjusted OR 2.65 [95% CI, 1.49-4.73], P=0.001). EVT was also associated with higher risks of symptomatic intracranial hemorrhage in both groups (P=0.002 and 0.007, ",
-        "結論": "In patients with acute ischemic stroke and large infarct, EVT was associated with improved functional outcomes but a higher risk of hemorrhagic complications. We did not find statistically significant evidence of interaction between EVT and RI status for 90-day outcomes."
-      },
-      "相關趨勢": [
-        "臨床結局: mortality"
-      ],
-      "關鍵詞": [
-        "acute ischemic stroke",
-        "clinical outcomes",
-        "endovascular treatment",
-        "large infarct",
-        "renal insufficiency"
-      ],
-      "MeSH詞彙": [
-        "Humans",
-        "Male",
-        "Female",
-        "Ischemic Stroke",
-        "Prospective Studies",
-        "Endovascular Procedures",
-        "Aged",
-        "Treatment Outcome",
-        "Renal Insufficiency",
+        "Ferritins",
+        "Heart Failure",
         "Risk Factors"
       ],
       "是否高影響力期刊": false,
-      "PubMed連結": "https://pubmed.ncbi.nlm.nih.gov/43018048/",
-      "DOI": "10.1161/JAHA.126.050498"
+      "PubMed連結": "https://pubmed.ncbi.nlm.nih.gov/42139543/",
+      "DOI": "10.1093/ejhf/xuag171"
     },
     {
-      "pmid": "43043482",
-      "標題": "Regional disparities in clinicopathological characteristics and overall survival after radical nephroureterectomy for upper tract urothelial carcinoma: a multi-institutional cohort study across European and Taiwanese centers.",
-      "期刊": "World journal of urology",
-      "發表日期": "2026 Nov 17",
+      "pmid": "43104418",
+      "標題": "Development and internal validation of a nomogram to predict favorable stone-clearance outcome after supine mini-percutaneous nephrolithotomy for complex renal stones: a prospective single-center cohort study.",
+      "期刊": "BMC urology",
+      "發表日期": "2026 Nov 27",
       "研究類型": "研究",
       "PICO": {
-        "P_族群": "underwent RNU at 29 centres across Europe and Taiwan",
-        "I_介入": "radical nephroureterectomy (RNU) at European and Taiwanese centres",
+        "P_族群": "complex renal stones who",
+        "I_介入": "",
         "C_對照": "",
-        "O_結果": "whether clinicopathologic features and survival differ between patients treated with radical nephroureterectomy (RNU) at European and Taiwanese centres"
+        "O_結果": ""
       },
-      "中文摘要": "【研究目的】本研究旨在探討Upper tract urothelial carcinoma (UTUC) shows marked geographic variation, partly driven by differences in carcinogenic exposures such as smoking and region-specific environmental toxins. These factors may influence tumour characteristics and outcomes.\n\n【研究方法】Data from patients who underwent RNU at 29 centres across Europe and Taiwan were collected. Variable selection for multivariable analysis was performed via LASSO, followed by an adjusted Cox proportional hazards model to identify independent predictors of overall survival (OS).\n\n【主要結果】AND LIMITATIONS: A total of 2634 patients were included (European: n=2036; Taiwanese: n=598). Taiwanese patients were more often female, had better ECOG performance status, were more frequently never-smokers, had lower clinical T stage, smaller tumours, and more frequently low-grade disease.\n\n【結論】AND CLINICAL IMPLICATIONS: Despite substantial differences in baseline patient characteristics and treatment patterns, geographic region was not independently associated with OS.",
+      "中文摘要": "【研究背景】Individualized prediction of a favorable stone-clearance outcome after supine mini-percutaneous nephrolithotomy (mini-PCNL) for complex renal stones remains challenging.\n\n【研究方法】This prospective single-center cohort study enrolled adults with complex renal stones who were candidates for PCNL. Of 213 enrolled patients, 150 ultimately underwent supine mini-PCNL.\n\n【主要結果】At 4 weeks, 106/150 patients (70.7%) achieved the predefined favorable stone-clearance outcome, while 44/150 (29.3%) did not achieve favorable stone-clearance outcome. The full model had an apparent C-statistic of 0.784 and an optimism-corrected C-index of 0.\n\n【結論】A three-parameter nomogram incorporating GSS, stone surface area, and stone density was developed with internal validation. Because the cohort was smaller than the conservative prediction-model-specific sample-size target, was single-center, and involved post-enrollment procedure selection, the mode...",
       "結構化摘要": {
-        "背景": "AND",
-        "目的": "Upper tract urothelial carcinoma (UTUC) shows marked geographic variation, partly driven by differences in carcinogenic exposures such as smoking and region-specific environmental toxins. These factors may influence tumour characteristics and outcomes. We assessed whether clinicopathologic features and survival differ between patients treated with radical nephroureterectomy (RNU) at European and Taiwanese centres.",
-        "方法": "Data from patients who underwent RNU at 29 centres across Europe and Taiwan were collected. Variable selection for multivariable analysis was performed via LASSO, followed by an adjusted Cox proportional hazards model to identify independent predictors of overall survival (OS). One-to-one propensity score matching (PSM) was applied to balance confounders prior to Kaplan-Meier and restricted mean survival time analyses. KEY FINDINGS AND LIMITATIONS: A total of 2634 patients were included (Europea",
-        "結論": "AND CLINICAL IMPLICATIONS: Despite substantial differences in baseline patient characteristics and treatment patterns, geographic region was not independently associated with OS. Outcomes after RNU appear to be primarily determined by established patient- and tumour-level prognostic factors rather than by geographic origin per se. In this study, we compared patients with upper tract urothelial carcinoma treated in Europe and Taiwan. Although patients in Taiwan had smaller tumours and were genera"
+        "背景": "Individualized prediction of a favorable stone-clearance outcome after supine mini-percutaneous nephrolithotomy (mini-PCNL) for complex renal stones remains challenging. Existing nephrolithometry systems quantify stone complexity but do not provide individualized probability estimates for this specific surgical setting.",
+        "方法": "This prospective single-center cohort study enrolled adults with complex renal stones who were candidates for PCNL. Of 213 enrolled patients, 150 ultimately underwent supine mini-PCNL. Favorable stone clearance was defined as complete absence of residual fragments or residual fragments measuring ≤ 4 mm on 4-week non-contrast computed tomography (NCCT) before any auxiliary treatment. Guy's Stone Score (GSS), stone surface area, and stone density were prespecified predictors. A multivariable logis",
+        "結果": "At 4 weeks, 106/150 patients (70.7%) achieved the predefined favorable stone-clearance outcome, while 44/150 (29.3%) did not achieve favorable stone-clearance outcome. The full model had an apparent C-statistic of 0.784 and an optimism-corrected C-index of 0.774, with an optimism-corrected calibration intercept of 0.051 and slope of 0.941. The GSS-only model had an optimism-corrected C-index of 0.712.",
+        "結論": "A three-parameter nomogram incorporating GSS, stone surface area, and stone density was developed with internal validation. Because the cohort was smaller than the conservative prediction-model-specific sample-size target, was single-center, and involved post-enrollment procedure selection, the model should be considered preliminary and requires external validation before routine clinical implementation. The study was registered retrospectively in the Pan African Clinical Trial Registry."
       },
       "相關趨勢": [],
       "關鍵詞": [
-        "Europe",
-        "Geographic variation",
-        "Overall survival",
-        "Radical nephroureterectomy",
-        "Taiwan",
-        "Upper tract urothelial carcinoma"
+        "Complex renal stones",
+        "Favorable stone-clearance outcome",
+        "Guy's Stone Score",
+        "Internal validation",
+        "Nomogram",
+        "Prediction model",
+        "Stone density",
+        "Stone surface area",
+        "Supine mini-PCNL"
       ],
       "MeSH詞彙": [
-        "Aged",
-        "Female",
         "Humans",
+        "Nephrolithotomy, Percutaneous",
+        "Kidney Calculi",
+        "Prospective Studies",
+        "Nomograms",
+        "Female",
+        "Treatment Outcome",
         "Male",
         "Middle Aged",
-        "Carcinoma, Transitional Cell",
-        "Cohort Studies",
-        "Europe",
-        "Kidney Neoplasms",
-        "Nephroureterectomy"
+        "Cohort Studies"
       ],
       "是否高影響力期刊": false,
-      "PubMed連結": "https://pubmed.ncbi.nlm.nih.gov/43043482/",
-      "DOI": "10.1007/s00345-026-06867-3"
+      "PubMed連結": "https://pubmed.ncbi.nlm.nih.gov/43104418/",
+      "DOI": "10.1186/s12894-026-02420-x"
     },
     {
-      "pmid": "42979794",
-      "標題": "Rituximab combined with low-dose, short-course glucocorticoids versus standard glucocorticoid therapy in adults with newly diagnosed minimal change disease: A retrospective cohort study.",
-      "期刊": "Nephrologie & therapeutique",
-      "發表日期": "2026 Nov 17",
+      "pmid": "43108523",
+      "標題": "Frequent Pattern Mining for Early Risk Signal Detection in Population Health Data: Nationwide Retrospective Cohort Study.",
+      "期刊": "JMIR medical informatics",
+      "發表日期": "2026 Nov 26",
       "研究類型": "研究",
       "PICO": {
-        "P_族群": "newly diagnosed minimal change disease: A retrospective cohort study",
-        "I_介入": "RTX (1 g on days 1 and 15) plus low-dose methylprednisolone (0",
-        "C_對照": "standard glucocorticoid therapy in adults with newly diagnosed minimal change disease: A retrospective cohort study",
-        "O_結果": "lower in the RTX group (15% vs"
+        "P_族群": "the target disease and at least 5 patients",
+        "I_介入": "",
+        "C_對照": "",
+        "O_結果": ""
       },
-      "中文摘要": "【研究目的】本研究旨在探討To evaluate the efficacy and safety of rituximab (RTX) combined with low-dose, short-course glucocorticoids (GC) in adults with newly diagnosed minimal change disease (MCD).\n\n【研究方法】We retrospectively analyzed 45 adults with newly diagnosed MCD. The RTX group (n=20) received RTX (1 g on days 1 and 15) plus low-dose methylprednisolone (0.25-0.30 mg/kg/day for 3 months). The GC group (n=25) received standard full-dose GCs.\n\n【主要結果】Baseline characteristics were similar. Complete remission (CR) rates were comparable (95% vs. 92%, P>0.05). The relapse rate within 12 months was significantly lower in the RTX group (15% vs. 56%, P=0.004).\n\n【結論】This RTX-based regimen may be a promising first-line alternative for selected patients with newly diagnosed MCD.",
+      "中文摘要": "【研究目的】本世代研究旨在探討The study aimed to identify and validate temporal disease associations using frequent pattern mining and statistical validation techniques in a nationwide patient-record database.\n\n【研究方法】We analyzed health records of 3,987,382 Finnish patients. The records were transformed into patient timelines by using the date on which the first record was entered into the database.\n\n【主要結果】We identified several clinically interpretable temporal disease connections. For example, acute kidney failure was most strongly preceded by unspecified kidney failure (RR 15.13, 95% CI 14.24-16.07), chronic kidney disease (RR 11.02, 95% CI 10.53-11.54), and sepsis (RR 9.76, 95% CI 9.27-10.27).\n\n【結論】Frequent pattern mining, when integrated with RR/CI and precision filtering, produces clinically interpretable temporal connections that can support hypothesis generation. External validation with other datasets and cohorts is essential.",
       "結構化摘要": {
-        "方法": "We retrospectively analyzed 45 adults with newly diagnosed MCD. The RTX group (n=20) received RTX (1 g on days 1 and 15) plus low-dose methylprednisolone (0.25-0.30 mg/kg/day for 3 months). The GC group (n=25) received standard full-dose GCs. Remission rates, relapse rates within 12 months, laboratory parameters, and adverse events were compared.",
-        "結果": "Baseline characteristics were similar. Complete remission (CR) rates were comparable (95% vs. 92%, P>0.05). The relapse rate within 12 months was significantly lower in the RTX group (15% vs. 56%, P=0.004). Serum albumin levels and lipid profiles improved in both groups; renal function remained stable. Cushingoid features were significantly less frequent in the RTX group (5% vs. 84%, P<0.001). No severe adverse events occurred.",
-        "結論": "This RTX-based regimen may be a promising first-line alternative for selected patients with newly diagnosed MCD."
+        "背景": "Many diseases often develop through sequences of related conditions over time. Identifying how diagnoses occur over time may help detect early risk signals before severe outcomes arise. Clinically significant patterns are limited because many population-level studies focus on disease co-occurrence rather than the temporal order of diagnoses.",
+        "目的": "The study aimed to identify and validate temporal disease associations using frequent pattern mining and statistical validation techniques in a nationwide patient-record database.",
+        "方法": "We analyzed health records of 3,987,382 Finnish patients. The records were transformed into patient timelines by using the date on which the first record was entered into the database. To identify the most common patterns for each unique disease, we applied the frequent pattern growth algorithm using a minimum support of 5% of patients with the target disease and at least 5 patients. To validate each pattern, we applied a combination of relative risk (RR), a 95% CI, and relative width to measure",
+        "結果": "We identified several clinically interpretable temporal disease connections. For example, acute kidney failure was most strongly preceded by unspecified kidney failure (RR 15.13, 95% CI 14.24-16.07), chronic kidney disease (RR 11.02, 95% CI 10.53-11.54), and sepsis (RR 9.76, 95% CI 9.27-10.27). It was also grouped with heart failure-related combinations (RR 10.76, 95% CI 10.27-11.27). Diabetic foot ulcer with type 1 or type 2 diabetes was strongly associated with osteomyelitis, with an RR of 157",
+        "結論": "Frequent pattern mining, when integrated with RR/CI and precision filtering, produces clinically interpretable temporal connections that can support hypothesis generation. External validation with other datasets and cohorts is essential."
       },
-      "相關趨勢": [],
+      "相關趨勢": [
+        "研究主題: heart failure"
+      ],
       "關鍵詞": [
-        "adverse drug reactions",
-        "glucocorticoids",
-        "minimal change disease",
-        "relapse",
-        "remission induction",
-        "rituximab"
+        "\n          ",
+        "CI",
+        "FP-growth",
+        "disease pattern",
+        "disease progression",
+        "frequent pattern growth",
+        "medical data analysis",
+        "relative risk",
+        "relative width"
       ],
       "MeSH詞彙": [
         "Humans",
-        "Rituximab",
         "Retrospective Studies",
+        "Data Mining",
+        "Finland",
         "Female",
-        "Glucocorticoids",
         "Male",
-        "Middle Aged",
-        "Adult",
-        "Nephrosis, Lipoid",
-        "Remission Induction"
+        "Population Health",
+        "Risk Assessment",
+        "Aged",
+        "Middle Aged"
       ],
       "是否高影響力期刊": false,
-      "PubMed連結": "https://pubmed.ncbi.nlm.nih.gov/42979794/",
-      "DOI": "10.1684/ndt.2026.203"
+      "PubMed連結": "https://pubmed.ncbi.nlm.nih.gov/43108523/",
+      "DOI": "10.2196/94284"
     },
     {
-      "pmid": "43037661",
-      "標題": "Impact of donor size on short- and long-term outcomes in pediatric kidney transplant recipients: where is the mismatch limit? Analysis of the Scientific Registry of Transplant Recipients database.",
-      "期刊": "Pediatric nephrology (Berlin, Germany)",
-      "發表日期": "2026 Nov 16",
+      "pmid": "43084008",
+      "標題": "Long-term renal outcomes and systemic complications in chronic hypoparathyroidism under conventional therapy: a multicenter cohort study.",
+      "期刊": "Endocrine",
+      "發表日期": "2026 Nov 25",
       "研究類型": "研究",
       "PICO": {
-        "P_族群": "chronic kidney disease stage 5",
-        "I_介入": "donor size",
-        "C_對照": "",
-        "O_結果": "graft loss; secondary endpoints were overall survival, acute rejection, and kidney function"
+        "P_族群": "chronic hypoparathyroidism (HP) managed with conventional therapy at tertiary endocrinology centers",
+        "I_介入": "",
+        "C_對照": "81",
+        "O_結果": ""
       },
-      "中文摘要": "【研究目的】本世代研究旨在探討ed to evaluate the impact of donor-recipient height mismatch on short- and long-term outcomes in pediatric kidney transplant recipients.\n\n【研究方法】We conducted a retrospective cohort study using the Scientific Registry of Transplant Recipients (SRTR), including pediatric kidney transplant recipients between 2010 and 2020. The primary endpoint was graft loss; secondary endpoints were overall survival, acute rejection, and kidney function.\n\n【主要結果】A total of 5321 patients were included (mean age 10.4 ± 5.2 years). A higher donor to recipient height ratio was associated with an increased risk of graft loss (HR 1.90; 95% CI 1.09-3.30; p = 0.023).\n\n【結論】Donor-recipient height mismatch increases the risk of graft loss in children; but this adverse effect diminished with recipient age. While height matching should be prioritized in early childhood, flexible allocation, including the use of larger adult living donor organs, remains a sound clinical st...",
+      "中文摘要": "【研究目的】本世代研究旨在探討To evaluate long-term clinical outcomes and systemic complications in patients with chronic hypoparathyroidism (HP) managed with conventional therapy at tertiary endocrinology centers.\n\n【研究方法】This retrospective multicenter cohort study included patients followed at four referral centers in Rio de Janeiro, Brazil (2018-2021). Demographic, clinical, laboratory, therapeutic, and complication data were evaluated. Data are presented as n (%) or median (p25-p75).\n\n【主要結果】Of 113 participants (93.8% women; median age 46 years [37-56]; median disease duration 7.5 years [4-15]), HP was postsurgical in 93.8%, most often for nontoxic multinodular goiter (63.8%). Conventional therapy improved serum calcium and reduced phosphate (both p < 0.001).\n\n【結論】Although conventional therapy promotes adequate metabolic control, clinically relevant complications persist, most notably progressive renal decline affecting nearly one-third of the cohort.",
       "結構化摘要": {
-        "背景": "AND HYPOTHESIS: The impact of kidney size mismatch on outcomes after pediatric kidney transplantation remains poorly understood. This study aimed to evaluate the impact of donor-recipient height mismatch on short- and long-term outcomes in pediatric kidney transplant recipients.",
-        "方法": "We conducted a retrospective cohort study using the Scientific Registry of Transplant Recipients (SRTR), including pediatric kidney transplant recipients between 2010 and 2020. The primary endpoint was graft loss; secondary endpoints were overall survival, acute rejection, and kidney function. Hazard ratios were calculated using Fine and Gray's proportional subdistribution hazards models.",
-        "結果": "A total of 5321 patients were included (mean age 10.4 ± 5.2 years). A higher donor to recipient height ratio was associated with an increased risk of graft loss (HR 1.90; 95% CI 1.09-3.30; p = 0.023). However, this adverse effect decreased with increasing recipient age (interaction age × HD/Rr: HR 0.93; 95% CI 0.88-0.99; p = 0.016). No significant differences were observed regarding acute rejection or overall survival.",
-        "結論": "Donor-recipient height mismatch increases the risk of graft loss in children; but this adverse effect diminished with recipient age. While height matching should be prioritized in early childhood, flexible allocation, including the use of larger adult living donor organs, remains a sound clinical strategy in children with chronic kidney disease stage 5, as the benefits of transplantation outweigh the risk of size mismatch."
+        "方法": "This retrospective multicenter cohort study included patients followed at four referral centers in Rio de Janeiro, Brazil (2018-2021). Demographic, clinical, laboratory, therapeutic, and complication data were evaluated. Data are presented as n (%) or median (p25-p75).",
+        "結果": "Of 113 participants (93.8% women; median age 46 years [37-56]; median disease duration 7.5 years [4-15]), HP was postsurgical in 93.8%, most often for nontoxic multinodular goiter (63.8%). Conventional therapy improved serum calcium and reduced phosphate (both p < 0.001). Estimated glomerular filtration rate (eGFR) declined over follow-up (93.1 vs. 81.1 mL/min/1.73 m²; p < 0.001), with chronic kidney disease (CKD) progression in 32.3%. Advanced CKD stages were associated with systemic arterial h",
+        "結論": "Although conventional therapy promotes adequate metabolic control, clinically relevant complications persist, most notably progressive renal decline affecting nearly one-third of the cohort. CKD progression was associated with older age, longer disease duration, and a higher burden of SAH and DM, indicating a multifactorial process rather than a single cause. These findings underscore the need for rigorous long-term monitoring of renal and cardiometabolic risk in chronic HP, and for prospective,"
       },
       "相關趨勢": [],
       "關鍵詞": [
-        "Donor-recipient mismatch",
-        "Graft survival",
-        "Patient survival",
-        "Pediatric kidney transplantation"
+        "Calcium metabolism",
+        "Chronic kidney disease",
+        "Conventional therapy",
+        "Hypoparathyroidism",
+        "Long-term outcomes"
       ],
-      "MeSH詞彙": [],
+      "MeSH詞彙": [
+        "Humans",
+        "Hypoparathyroidism",
+        "Female",
+        "Middle Aged",
+        "Retrospective Studies",
+        "Renal Insufficiency, Chronic",
+        "Male",
+        "Adult",
+        "Glomerular Filtration Rate",
+        "Treatment Outcome"
+      ],
       "是否高影響力期刊": false,
-      "PubMed連結": "https://pubmed.ncbi.nlm.nih.gov/43037661/",
-      "DOI": "10.1007/s00467-026-07601-2"
+      "PubMed連結": "https://pubmed.ncbi.nlm.nih.gov/43084008/",
+      "DOI": "10.1007/s12020-026-04765-7"
+    },
+    {
+      "pmid": "42966155",
+      "標題": "Adjunctive fucoidan, fucoxanthin, and l-carnitine mitigate albuminuria and preserve eGFR over a 12-week treatment period in diabetic kidney disease: A translational study and proof-of-concept randomized clinical trial.",
+      "期刊": "Phytomedicine : international journal of phytotherapy and phytopharmacology",
+      "發表日期": "2026 Nov 25",
+      "研究類型": "隨機對照試驗",
+      "PICO": {
+        "P_族群": "baseline dyslipidemia (p < 0",
+        "I_介入": "FFL for 8 weeks",
+        "C_對照": "control (Geometric Mean Ratio [GMR] = 0",
+        "O_結果": "whether a standardized marine formula comprising oligo-fucoidan"
+      },
+      "中文摘要": "【研究目的】本隨機對照試驗旨在探討Standard therapies for diabetic kidney disease (DKD) reduce albuminuria but trigger an acute eGFR decline, limiting clinical initiation. We evaluated whether a standardized marine formula comprising oligo-fucoidan, fucoxanthin, and l-carnitine (FFL) provides potential renoprotective effects with sta...\n\n【研究方法】Preclinically, diabetic CKD mice received FFL for 8 weeks. Clinically, a 12-week randomized trial evaluated adjunctive FFL in DKD patients receiving SGLT2 inhibitors (100%) and ACEIs/ARBs (85.5%).\n\n【主要結果】Preclinically, FFL significantly attenuated renal dysfunction, tubulointerstitial fibrosis, and inflammation. Clinically, baseline-adjusted robust ANCOVA showed that adjunctive FFL achieved a highly significant, adjusted 39.\n\n【結論】Standardized marine FFL is a safe, well-tolerated adjunctive therapy that reduces albuminuria and dyslipidemia while preserving stable renal hemodynamics over 12 weeks.",
+      "結構化摘要": {
+        "背景": "AND AIM: Standard therapies for diabetic kidney disease (DKD) reduce albuminuria but trigger an acute eGFR decline, limiting clinical initiation. We evaluated whether a standardized marine formula comprising oligo-fucoidan, fucoxanthin, and l-carnitine (FFL) provides potential renoprotective effects with stable renal function.",
+        "方法": "Preclinically, diabetic CKD mice received FFL for 8 weeks. Clinically, a 12-week randomized trial evaluated adjunctive FFL in DKD patients receiving SGLT2 inhibitors (100%) and ACEIs/ARBs (85.5%). Efficacy was analyzed using baseline-adjusted robust ANCOVA (per-protocol, n = 55) and validated under intention-to-treat (ITT, n = 63) sensitivity analysis with Baseline Observation Carried Forward imputation.",
+        "結果": "Preclinically, FFL significantly attenuated renal dysfunction, tubulointerstitial fibrosis, and inflammation. Clinically, baseline-adjusted robust ANCOVA showed that adjunctive FFL achieved a highly significant, adjusted 39.40% greater reduction in UACR compared to control (Geometric Mean Ratio [GMR] = 0.60; 95% CI: 0.40-0.90; p = 0.01), which was validated under ITT-ANCOVA sensitivity analysis (adjusted 32.18% greater UACR reduction; GMR = 0.67; 95% CI: 0.48-0.93; p = 0.01). Crucially, eGFR rem",
+        "結論": "Standardized marine FFL is a safe, well-tolerated adjunctive therapy that reduces albuminuria and dyslipidemia while preserving stable renal hemodynamics over 12 weeks."
+      },
+      "相關趨勢": [
+        "治療方法: SGLT2 inhibitor",
+        "研究主題: inflammation",
+        "研究主題: fibrosis",
+        "臨床結局: eGFR decline"
+      ],
+      "關鍵詞": [
+        "Albuminuria",
+        "Diabetic kidney disease",
+        "Fucoxanthin",
+        "Oligo-fucoidan",
+        "Translational medicine",
+        "eGFR"
+      ],
+      "MeSH詞彙": [
+        "Diabetic Nephropathies",
+        "Animals",
+        "Male",
+        "Humans",
+        "Albuminuria",
+        "Female",
+        "Xanthophylls",
+        "Glomerular Filtration Rate",
+        "Carnitine",
+        "Polysaccharides"
+      ],
+      "是否高影響力期刊": false,
+      "PubMed連結": "https://pubmed.ncbi.nlm.nih.gov/42966155/",
+      "DOI": "10.1016/j.phymed.2026.158870"
+    },
+    {
+      "pmid": "42484092",
+      "標題": "Serum hCG reference values in menopausal women across four immunoassay platforms: implications of renal function for clinical interpretation.",
+      "期刊": "Clinical chemistry and laboratory medicine",
+      "發表日期": "2026 Nov 25",
+      "研究類型": "研究",
+      "PICO": {
+        "P_族群": "eGFR <15 mL/min",
+        "I_介入": "",
+        "C_對照": "",
+        "O_結果": "on four automated platforms (Atellica® IM"
+      },
+      "中文摘要": "【研究目的】本研究旨在探討Most available data on human chorionic gonadotropin (hCG) elevations in menopausal women are derived from studies using Roche assays, with limited evidence across other immunoassay platforms.\n\n【研究方法】In this prospective study, 300 women were divided into five groups (n=60 each): perimenopausal (40-54 years), three postmenopausal age groups (55-69, 70-84, ≥85 years; all with estimated glomerular filtration rate [eGFR] ≥15 mL/min), and postmenopausal women with end-stage renal disease (ESRD; eGFR ...\n\n【主要結果】hCG levels correlated positively with age and gonadotropins and negatively with renal function. In women <55 years, values were consistently <5 IU/L. Among postmenopausal women (eGFR ≥15 mL/min), hCG concentrations were higher in those ≥85 years than in the 55-69 and 70-84 groups; however, this diff...\n\n【結論】Renal function is a major determinant of hCG elevation in menopausal women. Renal function-stratified reference thresholds improve the accuracy of clinical interpretation.",
+      "結構化摘要": {
+        "目的": "Most available data on human chorionic gonadotropin (hCG) elevations in menopausal women are derived from studies using Roche assays, with limited evidence across other immunoassay platforms. This study aimed to establish assay-specific reference values for hCG and evaluate the impact of age and renal function.",
+        "方法": "In this prospective study, 300 women were divided into five groups (n=60 each): perimenopausal (40-54 years), three postmenopausal age groups (55-69, 70-84, ≥85 years; all with estimated glomerular filtration rate [eGFR] ≥15 mL/min), and postmenopausal women with end-stage renal disease (ESRD; eGFR <15 mL/min). Serum hCG was measured on four automated platforms (Atellica® IM, Liaison® XL, Alinity® i, Roche cobas®). Reference thresholds were defined for each subgroup using the maximum observed hC",
+        "結果": "hCG levels correlated positively with age and gonadotropins and negatively with renal function. In women <55 years, values were consistently <5 IU/L. Among postmenopausal women (eGFR ≥15 mL/min), hCG concentrations were higher in those ≥85 years than in the 55-69 and 70-84 groups; however, this difference disappeared when analyses were restricted to women with preserved renal function (eGFR ≥60 mL/min). Reference values were therefore stratified according to renal function. Proposed cutoffs were",
+        "結論": "Renal function is a major determinant of hCG elevation in menopausal women. Renal function-stratified reference thresholds improve the accuracy of clinical interpretation."
+      },
+      "相關趨勢": [],
+      "關鍵詞": [
+        "chronic kidney disease",
+        "human chorionic gonadotropin",
+        "immunoassay",
+        "postmenopausal women",
+        "reference values"
+      ],
+      "MeSH詞彙": [
+        "Humans",
+        "Female",
+        "Middle Aged",
+        "Reference Values",
+        "Immunoassay",
+        "Chorionic Gonadotropin",
+        "Aged",
+        "Adult",
+        "Menopause",
+        "Aged, 80 and over"
+      ],
+      "是否高影響力期刊": false,
+      "PubMed連結": "https://pubmed.ncbi.nlm.nih.gov/42484092/",
+      "DOI": "10.1515/cclm-2026-0704"
     }
   ],
   "研究想法": [
     {
       "類型": "熱門主題延伸",
       "關鍵詞": "cardiovascular",
-      "頻率": 2,
-      "想法": "目前 'cardiovascular' 是研究熱點 (2 篇相關文章)，可考慮：\n1. 在本地族群中驗證相關發現\n2. 結合其他熱門主題進行交叉研究\n3. 針對特定亞群進行深入分析",
+      "頻率": 6,
+      "想法": "目前 'cardiovascular' 是研究熱點 (6 篇相關文章)，可考慮：\n1. 在本地族群中驗證相關發現\n2. 結合其他熱門主題進行交叉研究\n3. 針對特定亞群進行深入分析",
       "建議研究類型": "觀察性研究 / 回顧性分析"
     },
     {
       "類型": "熱門主題延伸",
       "關鍵詞": "mortality",
-      "頻率": 2,
-      "想法": "目前 'mortality' 是研究熱點 (2 篇相關文章)，可考慮：\n1. 在本地族群中驗證相關發現\n2. 結合其他熱門主題進行交叉研究\n3. 針對特定亞群進行深入分析",
+      "頻率": 5,
+      "想法": "目前 'mortality' 是研究熱點 (5 篇相關文章)，可考慮：\n1. 在本地族群中驗證相關發現\n2. 結合其他熱門主題進行交叉研究\n3. 針對特定亞群進行深入分析",
       "建議研究類型": "觀察性研究 / 回顧性分析"
     },
     {
       "類型": "熱門主題延伸",
-      "關鍵詞": "eGFR decline",
+      "關鍵詞": "heart failure",
+      "頻率": 3,
+      "想法": "目前 'heart failure' 是研究熱點 (3 篇相關文章)，可考慮：\n1. 在本地族群中驗證相關發現\n2. 結合其他熱門主題進行交叉研究\n3. 針對特定亞群進行深入分析",
+      "建議研究類型": "觀察性研究 / 回顧性分析"
+    },
+    {
+      "類型": "熱門主題延伸",
+      "關鍵詞": "biomarker",
       "頻率": 2,
-      "想法": "目前 'eGFR decline' 是研究熱點 (2 篇相關文章)，可考慮：\n1. 在本地族群中驗證相關發現\n2. 結合其他熱門主題進行交叉研究\n3. 針對特定亞群進行深入分析",
+      "想法": "目前 'biomarker' 是研究熱點 (2 篇相關文章)，可考慮：\n1. 在本地族群中驗證相關發現\n2. 結合其他熱門主題進行交叉研究\n3. 針對特定亞群進行深入分析",
+      "建議研究類型": "觀察性研究 / 回顧性分析"
+    },
+    {
+      "類型": "熱門主題延伸",
+      "關鍵詞": "inflammation",
+      "頻率": 1,
+      "想法": "目前 'inflammation' 是研究熱點 (1 篇相關文章)，可考慮：\n1. 在本地族群中驗證相關發現\n2. 結合其他熱門主題進行交叉研究\n3. 針對特定亞群進行深入分析",
+      "建議研究類型": "觀察性研究 / 回顧性分析"
+    },
+    {
+      "類型": "熱門主題延伸",
+      "關鍵詞": "fibrosis",
+      "頻率": 1,
+      "想法": "目前 'fibrosis' 是研究熱點 (1 篇相關文章)，可考慮：\n1. 在本地族群中驗證相關發現\n2. 結合其他熱門主題進行交叉研究\n3. 針對特定亞群進行深入分析",
       "建議研究類型": "觀察性研究 / 回顧性分析"
     },
     {
@@ -525,44 +618,58 @@
     },
     {
       "類型": "熱門主題延伸",
-      "關鍵詞": "oxidative stress",
+      "關鍵詞": "SGLT2 inhibitor",
       "頻率": 1,
-      "想法": "目前 'oxidative stress' 是研究熱點 (1 篇相關文章)，可考慮：\n1. 在本地族群中驗證相關發現\n2. 結合其他熱門主題進行交叉研究\n3. 針對特定亞群進行深入分析",
+      "想法": "目前 'SGLT2 inhibitor' 是研究熱點 (1 篇相關文章)，可考慮：\n1. 在本地族群中驗證相關發現\n2. 結合其他熱門主題進行交叉研究\n3. 針對特定亞群進行深入分析",
       "建議研究類型": "觀察性研究 / 回顧性分析"
+    },
+    {
+      "類型": "熱門主題延伸",
+      "關鍵詞": "eGFR decline",
+      "頻率": 1,
+      "想法": "目前 'eGFR decline' 是研究熱點 (1 篇相關文章)，可考慮：\n1. 在本地族群中驗證相關發現\n2. 結合其他熱門主題進行交叉研究\n3. 針對特定亞群進行深入分析",
+      "建議研究類型": "觀察性研究 / 回顧性分析"
+    },
+    {
+      "類型": "熱門主題延伸",
+      "關鍵詞": "hospitalization",
+      "頻率": 1,
+      "想法": "目前 'hospitalization' 是研究熱點 (1 篇相關文章)，可考慮：\n1. 在本地族群中驗證相關發現\n2. 結合其他熱門主題進行交叉研究\n3. 針對特定亞群進行深入分析",
+      "建議研究類型": "觀察性研究 / 回顧性分析"
+    },
+    {
+      "類型": "研究缺口",
+      "關鍵詞": "biomarker",
+      "頻率": 2,
+      "想法": "'biomarker' (診斷技術) 目前研究較少 (2 篇)，\n可能是新興或未被充分探索的領域，可考慮：\n1. 文獻回顧以了解現有證據\n2. 前瞻性觀察研究\n3. 與既有研究主題結合",
+      "建議研究類型": "系統性回顧 / 前瞻性研究"
+    },
+    {
+      "類型": "研究缺口",
+      "關鍵詞": "heart failure",
+      "頻率": 3,
+      "想法": "'heart failure' (研究主題) 目前研究較少 (3 篇)，\n可能是新興或未被充分探索的領域，可考慮：\n1. 文獻回顧以了解現有證據\n2. 前瞻性觀察研究\n3. 與既有研究主題結合",
+      "建議研究類型": "系統性回顧 / 前瞻性研究"
+    },
+    {
+      "類型": "研究缺口",
+      "關鍵詞": "inflammation",
+      "頻率": 1,
+      "想法": "'inflammation' (研究主題) 目前研究較少 (1 篇)，\n可能是新興或未被充分探索的領域，可考慮：\n1. 文獻回顧以了解現有證據\n2. 前瞻性觀察研究\n3. 與既有研究主題結合",
+      "建議研究類型": "系統性回顧 / 前瞻性研究"
+    },
+    {
+      "類型": "研究缺口",
+      "關鍵詞": "fibrosis",
+      "頻率": 1,
+      "想法": "'fibrosis' (研究主題) 目前研究較少 (1 篇)，\n可能是新興或未被充分探索的領域，可考慮：\n1. 文獻回顧以了解現有證據\n2. 前瞻性觀察研究\n3. 與既有研究主題結合",
+      "建議研究類型": "系統性回顧 / 前瞻性研究"
     },
     {
       "類型": "研究缺口",
       "關鍵詞": "finerenone",
       "頻率": 1,
       "想法": "'finerenone' (治療方法) 目前研究較少 (1 篇)，\n可能是新興或未被充分探索的領域，可考慮：\n1. 文獻回顧以了解現有證據\n2. 前瞻性觀察研究\n3. 與既有研究主題結合",
-      "建議研究類型": "系統性回顧 / 前瞻性研究"
-    },
-    {
-      "類型": "研究缺口",
-      "關鍵詞": "cardiovascular",
-      "頻率": 2,
-      "想法": "'cardiovascular' (研究主題) 目前研究較少 (2 篇)，\n可能是新興或未被充分探索的領域，可考慮：\n1. 文獻回顧以了解現有證據\n2. 前瞻性觀察研究\n3. 與既有研究主題結合",
-      "建議研究類型": "系統性回顧 / 前瞻性研究"
-    },
-    {
-      "類型": "研究缺口",
-      "關鍵詞": "oxidative stress",
-      "頻率": 1,
-      "想法": "'oxidative stress' (研究主題) 目前研究較少 (1 篇)，\n可能是新興或未被充分探索的領域，可考慮：\n1. 文獻回顧以了解現有證據\n2. 前瞻性觀察研究\n3. 與既有研究主題結合",
-      "建議研究類型": "系統性回顧 / 前瞻性研究"
-    },
-    {
-      "類型": "研究缺口",
-      "關鍵詞": "mortality",
-      "頻率": 2,
-      "想法": "'mortality' (臨床結局) 目前研究較少 (2 篇)，\n可能是新興或未被充分探索的領域，可考慮：\n1. 文獻回顧以了解現有證據\n2. 前瞻性觀察研究\n3. 與既有研究主題結合",
-      "建議研究類型": "系統性回顧 / 前瞻性研究"
-    },
-    {
-      "類型": "研究缺口",
-      "關鍵詞": "eGFR decline",
-      "頻率": 2,
-      "想法": "'eGFR decline' (臨床結局) 目前研究較少 (2 篇)，\n可能是新興或未被充分探索的領域，可考慮：\n1. 文獻回顧以了解現有證據\n2. 前瞻性觀察研究\n3. 與既有研究主題結合",
       "建議研究類型": "系統性回顧 / 前瞻性研究"
     },
     {
@@ -582,38 +689,49 @@
       "關鍵詞": "真實世界數據",
       "想法": "利用真實世界數據進行研究：\n1. 健保資料庫分析\n2. 電子病歷數據挖掘\n3. 多中心登錄資料分析",
       "建議研究類型": "真實世界研究 (RWE)"
+    },
+    {
+      "類型": "高影響力研究延伸",
+      "關鍵詞": "重要發現複製與延伸",
+      "想法": "本週有 3 篇高影響力期刊文章，可考慮：\n1. 在本地族群中驗證這些發現\n2. 探索可能的機轉\n3. 研究是否有族群差異",
+      "相關文章": [
+        "Preemptive assessment of self-care ability increas",
+        "Estimated glomerular filtration rate slope and kid",
+        "Parkinson disease imposes risk of kidney function "
+      ],
+      "建議研究類型": "驗證性研究 / 機轉研究"
     }
   ],
   "MeSH詞彙分析": {
-    "Humans": 11,
-    "Male": 11,
-    "Middle Aged": 10,
-    "Female": 10,
-    "Aged": 9,
-    "Retrospective Studies": 6,
-    "Risk Factors": 4,
-    "Adult": 4,
-    "Cohort Studies": 3,
-    "Renal Insufficiency, Chronic": 3,
+    "Humans": 17,
+    "Middle Aged": 17,
+    "Female": 16,
+    "Male": 16,
+    "Aged": 11,
+    "Adult": 8,
+    "Retrospective Studies": 8,
+    "Glomerular Filtration Rate": 6,
+    "Risk Factors": 5,
+    "Renal Insufficiency, Chronic": 4,
+    "Biomarkers": 3,
+    "Follow-Up Studies": 3,
+    "Prognosis": 3,
     "Treatment Outcome": 3,
-    "Glomerular Filtration Rate": 3,
-    "Incidence": 2,
-    "Risk Assessment": 2,
-    "Recurrence": 2,
+    "Kidney Function Tests": 3,
     "Acute Kidney Injury": 2,
-    "Kidney Neoplasms": 2,
-    "Follow-Up Studies": 1,
-    "Frailty": 1,
-    "HIV Infections": 1,
-    "Longitudinal Studies": 1,
-    "Prognosis": 1,
-    "Sex Hormone-Binding Globulin": 1,
-    "Testosterone": 1,
-    "Hyperkalemia": 1,
-    "Diabetes Mellitus, Type 2": 1,
-    "Naphthyridines": 1,
-    "Mineralocorticoid Receptor Antagonists": 1,
-    "Potassium": 1,
-    "Diabetic Nephropathies": 1
+    "Fibrinogen": 2,
+    "Wounds and Injuries": 2,
+    "Peptide Hydrolases": 2,
+    "Antithrombin III": 2,
+    "alpha-2-Antiplasmin": 2,
+    "Kidney Failure, Chronic": 2,
+    "Diabetes Mellitus, Type 2": 2,
+    "Risk Assessment": 2,
+    "Diabetic Nephropathies": 2,
+    "Disease Progression": 2,
+    "Cohort Studies": 2,
+    "Proportional Hazards Models": 2,
+    "Survival Rate": 2,
+    "Prospective Studies": 2
   }
 }
