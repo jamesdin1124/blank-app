@@ -1,46 +1,84 @@
 {
-  "總文章數": 19,
+  "總文章數": 66,
   "高影響力期刊文章數": 3,
-  "分析日期": "2026-11-30T20:54:42.340373",
+  "分析日期": "2026-12-07T21:29:39.245581",
   "趨勢關鍵詞統計": {
-    "診斷技術": {
-      "biomarker": 2
+    "臨床結局": {
+      "mortality": 21,
+      "hospitalization": 9,
+      "proteinuria": 5,
+      "eGFR decline": 2,
+      "ESKD": 1,
+      "quality of life": 1,
+      "patient-reported outcomes": 1
     },
     "研究主題": {
-      "cardiovascular": 6,
-      "heart failure": 3,
-      "inflammation": 1,
+      "cardiovascular": 11,
+      "heart failure": 5,
+      "inflammation": 5,
       "fibrosis": 1
     },
     "治療方法": {
-      "finerenone": 1,
-      "SGLT2 inhibitor": 1
+      "SGLT2 inhibitor": 4,
+      "GLP-1": 4,
+      "finerenone": 1
     },
-    "臨床結局": {
-      "mortality": 5,
-      "eGFR decline": 1,
-      "hospitalization": 1
+    "診斷技術": {
+      "biomarker": 4,
+      "machine learning": 1
     }
   },
   "熱門主題": [
     [
-      "cardiovascular",
-      6
+      "mortality",
+      21
     ],
     [
-      "mortality",
+      "cardiovascular",
+      11
+    ],
+    [
+      "hospitalization",
+      9
+    ],
+    [
+      "proteinuria",
       5
     ],
     [
       "heart failure",
-      3
-    ],
-    [
-      "biomarker",
-      2
+      5
     ],
     [
       "inflammation",
+      5
+    ],
+    [
+      "SGLT2 inhibitor",
+      4
+    ],
+    [
+      "GLP-1",
+      4
+    ],
+    [
+      "biomarker",
+      4
+    ],
+    [
+      "eGFR decline",
+      2
+    ],
+    [
+      "ESKD",
+      1
+    ],
+    [
+      "quality of life",
+      1
+    ],
+    [
+      "patient-reported outcomes",
       1
     ],
     [
@@ -52,93 +90,92 @@
       1
     ],
     [
-      "SGLT2 inhibitor",
-      1
-    ],
-    [
-      "eGFR decline",
-      1
-    ],
-    [
-      "hospitalization",
+      "machine learning",
       1
     ]
   ],
   "期刊分布": {
-    "Nephrology, dialysis, transplantation : official publication of the European Dialysis and Transplant Association - European Renal Association": 3,
-    "Blood advances": 2,
-    "Prenatal diagnosis": 1,
-    "Thyroid : official journal of the American Thyroid Association": 1,
-    "European heart journal": 1,
-    "Endocrine": 1,
-    "Phytomedicine : international journal of phytotherapy and phytopharmacology": 1,
-    "Zhonghua xin xue guan bing za zhi": 1,
-    "Renal failure": 1,
-    "PloS one": 1,
-    "World journal of urology": 1,
-    "Journal of robotic surgery": 1,
-    "BMC urology": 1,
-    "JMIR medical informatics": 1,
-    "Clinical chemistry and laboratory medicine": 1
+    "Renal failure": 24,
+    "Pediatric nephrology (Berlin, Germany)": 6,
+    "Journal of nephrology": 3,
+    "Journal of affective disorders": 2,
+    "American journal of kidney diseases : the official journal of the National Kidney Foundation": 2,
+    "International urology and nephrology": 2,
+    "Diabetes, obesity & metabolism": 2,
+    "Journal of the American Society of Nephrology : JASN": 2,
+    "American journal of transplantation : official journal of the American Society of Transplantation and the American Society of Transplant Surgeons": 2,
+    "Journal of the Endocrine Society": 1,
+    "Human reproduction (Oxford, England)": 1,
+    "Journal of the Formosan Medical Association = Taiwan yi zhi": 1,
+    "Blood pressure": 1,
+    "Clinical gastroenterology and hepatology : the official clinical practice journal of the American Gastroenterological Association": 1,
+    "The Thoracic and cardiovascular surgeon": 1
   },
   "文章類型分布": {
-    "Journal Article": 19,
-    "Randomized Controlled Trial": 6,
-    "Multicenter Study": 3,
-    "English Abstract": 1,
-    "Validation Study": 1
+    "Journal Article": 66,
+    "Multicenter Study": 13,
+    "Comparative Study": 11,
+    "Observational Study": 6,
+    "Systematic Review": 5,
+    "Randomized Controlled Trial": 4,
+    "Clinical Trial, Phase II": 2,
+    "Meta-Analysis": 1,
+    "Clinical Trial, Phase I": 1,
+    "Clinical Trial": 1
   },
   "MeSH詞彙頻率": {
-    "Humans": 17,
-    "Middle Aged": 17,
-    "Female": 16,
-    "Male": 16,
-    "Aged": 11,
-    "Adult": 8,
-    "Retrospective Studies": 8,
-    "Glomerular Filtration Rate": 6,
-    "Risk Factors": 5,
-    "Renal Insufficiency, Chronic": 4,
-    "Biomarkers": 3,
-    "Follow-Up Studies": 3,
-    "Prognosis": 3,
-    "Treatment Outcome": 3,
-    "Kidney Function Tests": 3,
-    "Acute Kidney Injury": 2,
-    "Fibrinogen": 2,
-    "Wounds and Injuries": 2,
-    "Peptide Hydrolases": 2,
-    "Antithrombin III": 2,
-    "alpha-2-Antiplasmin": 2,
-    "Kidney Failure, Chronic": 2,
-    "Diabetes Mellitus, Type 2": 2,
-    "Risk Assessment": 2,
-    "Diabetic Nephropathies": 2,
-    "Disease Progression": 2,
-    "Cohort Studies": 2,
-    "Proportional Hazards Models": 2,
-    "Survival Rate": 2,
-    "Prospective Studies": 2
+    "Humans": 65,
+    "Female": 60,
+    "Male": 58,
+    "Middle Aged": 52,
+    "Aged": 42,
+    "Retrospective Studies": 31,
+    "Adult": 22,
+    "Renal Insufficiency, Chronic": 21,
+    "Glomerular Filtration Rate": 20,
+    "Risk Factors": 19,
+    "Kidney Failure, Chronic": 15,
+    "Prospective Studies": 12,
+    "Treatment Outcome": 12,
+    "Cohort Studies": 11,
+    "Prognosis": 10,
+    "Child": 10,
+    "Renal Dialysis": 10,
+    "Acute Kidney Injury": 9,
+    "Kidney": 7,
+    "Child, Preschool": 7,
+    "Adolescent": 7,
+    "Disease Progression": 7,
+    "Diabetes Mellitus, Type 2": 7,
+    "Biomarkers": 6,
+    "Risk Assessment": 6,
+    "Incidence": 6,
+    "Time Factors": 6,
+    "Follow-Up Studies": 5,
+    "Peritoneal Dialysis": 5,
+    "Immunosuppressive Agents": 5
   },
   "按類別統計": {
     "兒童腎臟學": {
-      "文章數": 3,
+      "文章數": 16,
       "高影響力期刊文章數": 0,
       "主要期刊": {
-        "Blood advances": 1,
-        "Prenatal diagnosis": 1,
-        "Thyroid : official journal of the American Thyroid Association": 1
+        "Pediatric nephrology (Berlin, Germany)": 6,
+        "Journal of nephrology": 2,
+        "Renal failure": 1,
+        "Journal of affective disorders": 1,
+        "Journal of the Endocrine Society": 1
       }
     },
     "成人腎臟學": {
-      "文章數": 16,
+      "文章數": 50,
       "高影響力期刊文章數": 3,
       "主要期刊": {
-        "Nephrology, dialysis, transplantation : official publication of the European Dialysis and Transplant Association - European Renal Association": 3,
-        "Blood advances": 1,
-        "European heart journal": 1,
-        "Endocrine": 1,
-        "Phytomedicine : international journal of phytotherapy and phytopharmacology": 1
+        "Renal failure": 23,
+        "Diabetes, obesity & metabolism": 2,
+        "Journal of the American Society of Nephrology : JASN": 2,
+        "American journal of transplantation : official journal of the American Society of Transplantation and the American Society of Transplant Surgeons": 2,
+        "Clinical gastroenterology and hepatology : the official clinical practice journal of the American Gastroenterological Association": 1
       }
     }
   }
